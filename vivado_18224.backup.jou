@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2017.3.1 (64-bit)
+# SW Build 2035080 on Fri Oct 20 14:20:01 MDT 2017
+# IP Build 2034413 on Fri Oct 20 15:56:25 MDT 2017
+# Start of session at: Fri Jul  6 11:15:27 2018
+# Process ID: 18224
+# Current directory: d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10168 D:\Xilinx\Projects_Xilinx\detect_lfst_artix_final\detect_lfst_kintex.xpr
+# Log file: d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/vivado.log
+# Journal file: d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.xpr
+update_compile_order -fileset sources_1
+open_run impl_1

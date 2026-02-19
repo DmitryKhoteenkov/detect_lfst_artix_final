@@ -1,0 +1,73 @@
+module blackman_module #(parameter DATA_WIDTH=32, ADDR_WIDTH=9)
+   (input [ADDR_WIDTH-1:0] rd, input clk, output reg [DATA_WIDTH-1:0] out);
+
+   reg [DATA_WIDTH-1:0] rom[2**ADDR_WIDTH-1:0];
+   initial begin
+      rom[0]=32'h00000000;      rom[1]=32'h37644c8d;      rom[2]=32'h3864561f;      rom[3]=32'h3900796a;      rom[4]=32'h39647c63;      rom[5]=32'h39b29795;      rom[6]=32'h3a00a9ce;      rom[7]=32'h3a2f3fb1;
+      rom[8]=32'h3a65152c;      rom[9]=32'h3a911993;      rom[10]=32'h3ab351d7;      rom[11]=32'h3ad938fd;      rom[12]=32'h3b016a99;      rom[13]=32'h3b18169b;      rom[14]=32'h3b30a42b;      rom[15]=32'h3b4b1736;
+      rom[16]=32'h3b6773f1;      rom[17]=32'h3b82df6a;      rom[18]=32'h3b92fe4d;      rom[19]=32'h3ba41923;      rom[20]=32'h3bb6328a;      rom[21]=32'h3bc94d45;      rom[22]=32'h3bdd6c33;      rom[23]=32'h3bf29253;
+      rom[24]=32'h3c046161;      rom[25]=32'h3c10005e;      rom[26]=32'h3c1c27cd;      rom[27]=32'h3c28d966;      rom[28]=32'h3c3616f1;      rom[29]=32'h3c43e243;      rom[30]=32'h3c523d3c;      rom[31]=32'h3c6129ca;
+      rom[32]=32'h3c70a9e7;      rom[33]=32'h3c805fcb;      rom[34]=32'h3c88b674;      rom[35]=32'h3c9159fb;      rom[36]=32'h3c9a4b71;      rom[37]=32'h3ca38bee;      rom[38]=32'h3cad1c8b;      rom[39]=32'h3cb6fe69;
+      rom[40]=32'h3cc132a9;      rom[41]=32'h3ccbba73;      rom[42]=32'h3cd696ef;      rom[43]=32'h3ce1c94b;      rom[44]=32'h3ced52b6;      rom[45]=32'h3cf93462;      rom[46]=32'h3d02b7c1;      rom[47]=32'h3d0902a7;
+      rom[48]=32'h3d0f7b7d;      rom[49]=32'h3d1622e1;      rom[50]=32'h3d1cf96e;      rom[51]=32'h3d23ffc2;      rom[52]=32'h3d2b367a;      rom[53]=32'h3d329e32;      rom[54]=32'h3d3a3789;      rom[55]=32'h3d420319;
+      rom[56]=32'h3d4a017f;      rom[57]=32'h3d523357;      rom[58]=32'h3d5a993a;      rom[59]=32'h3d6333c3;      rom[60]=32'h3d6c0388;      rom[61]=32'h3d750922;      rom[62]=32'h3d7e4524;      rom[63]=32'h3d83dc12;
+      rom[64]=32'h3d88b159;      rom[65]=32'h3d8da2b0;      rom[66]=32'h3d92b05c;      rom[67]=32'h3d97daa4;      rom[68]=32'h3d9d21cc;      rom[69]=32'h3da28616;      rom[70]=32'h3da807c5;      rom[71]=32'h3dada719;
+      rom[72]=32'h3db3644f;      rom[73]=32'h3db93fa5;      rom[74]=32'h3dbf3956;      rom[75]=32'h3dc5519b;      rom[76]=32'h3dcb88ab;      rom[77]=32'h3dd1debc;      rom[78]=32'h3dd85400;      rom[79]=32'h3ddee8a9;
+      rom[80]=32'h3de59ce7;      rom[81]=32'h3dec70e4;      rom[82]=32'h3df364cd;      rom[83]=32'h3dfa78c8;      rom[84]=32'h3e00d67d;      rom[85]=32'h3e0480c3;      rom[86]=32'h3e083b47;      rom[87]=32'h3e0c0617;
+      rom[88]=32'h3e0fe140;      rom[89]=32'h3e13cccd;      rom[90]=32'h3e17c8cb;      rom[91]=32'h3e1bd540;      rom[92]=32'h3e1ff235;      rom[93]=32'h3e241fb0;      rom[94]=32'h3e285db4;      rom[95]=32'h3e2cac45;
+      rom[96]=32'h3e310b63;      rom[97]=32'h3e357b0f;      rom[98]=32'h3e39fb44;      rom[99]=32'h3e3e8c00;      rom[100]=32'h3e432d3c;      rom[101]=32'h3e47def2;      rom[102]=32'h3e4ca117;      rom[103]=32'h3e5173a1;
+      rom[104]=32'h3e565683;      rom[105]=32'h3e5b49ad;      rom[106]=32'h3e604d10;      rom[107]=32'h3e656098;      rom[108]=32'h3e6a8432;      rom[109]=32'h3e6fb7c7;      rom[110]=32'h3e74fb3e;      rom[111]=32'h3e7a4e7e;
+      rom[112]=32'h3e7fb16b;      rom[113]=32'h3e8291f3;      rom[114]=32'h3e8552e7;      rom[115]=32'h3e881b82;      rom[116]=32'h3e8aebb1;      rom[117]=32'h3e8dc361;      rom[118]=32'h3e90a27f;      rom[119]=32'h3e9388f4;
+      rom[120]=32'h3e9676ac;      rom[121]=32'h3e996b8f;      rom[122]=32'h3e9c6785;      rom[123]=32'h3e9f6a76;      rom[124]=32'h3ea27446;      rom[125]=32'h3ea584dd;      rom[126]=32'h3ea89c1c;      rom[127]=32'h3eabb9e8;
+      rom[128]=32'h3eaede22;      rom[129]=32'h3eb208ac;      rom[130]=32'h3eb53965;      rom[131]=32'h3eb8702d;      rom[132]=32'h3ebbace2;      rom[133]=32'h3ebeef60;      rom[134]=32'h3ec23785;      rom[135]=32'h3ec5852b;
+      rom[136]=32'h3ec8d82d;      rom[137]=32'h3ecc3064;      rom[138]=32'h3ecf8da9;      rom[139]=32'h3ed2efd2;      rom[140]=32'h3ed656b8;      rom[141]=32'h3ed9c22f;      rom[142]=32'h3edd320d;      rom[143]=32'h3ee0a625;
+      rom[144]=32'h3ee41e4b;      rom[145]=32'h3ee79a50;      rom[146]=32'h3eeb1a07;      rom[147]=32'h3eee9d41;      rom[148]=32'h3ef223cc;      rom[149]=32'h3ef5ad78;      rom[150]=32'h3ef93a14;      rom[151]=32'h3efcc96c;
+      rom[152]=32'h3f002da7;      rom[153]=32'h3f01f7c4;      rom[154]=32'h3f03c2f1;      rom[155]=32'h3f058f14;      rom[156]=32'h3f075c12;      rom[157]=32'h3f0929cf;      rom[158]=32'h3f0af831;      rom[159]=32'h3f0cc71c;
+      rom[160]=32'h3f0e9672;      rom[161]=32'h3f106618;      rom[162]=32'h3f1235f2;      rom[163]=32'h3f1405e0;      rom[164]=32'h3f15d5c8;      rom[165]=32'h3f17a58b;      rom[166]=32'h3f19750b;      rom[167]=32'h3f1b442b;
+      rom[168]=32'h3f1d12cd;      rom[169]=32'h3f1ee0d1;      rom[170]=32'h3f20ae1a;      rom[171]=32'h3f227a89;      rom[172]=32'h3f2445ff;      rom[173]=32'h3f26105d;      rom[174]=32'h3f27d985;      rom[175]=32'h3f29a156;
+      rom[176]=32'h3f2b67b2;      rom[177]=32'h3f2d2c79;      rom[178]=32'h3f2eef8c;      rom[179]=32'h3f30b0cb;      rom[180]=32'h3f327017;      rom[181]=32'h3f342d50;      rom[182]=32'h3f35e856;      rom[183]=32'h3f37a109;
+      rom[184]=32'h3f39574b;      rom[185]=32'h3f3b0afb;      rom[186]=32'h3f3cbbfa;      rom[187]=32'h3f3e6a29;      rom[188]=32'h3f401567;      rom[189]=32'h3f41bd95;      rom[190]=32'h3f436294;      rom[191]=32'h3f450445;
+      rom[192]=32'h3f46a289;      rom[193]=32'h3f483d40;      rom[194]=32'h3f49d44c;      rom[195]=32'h3f4b678e;      rom[196]=32'h3f4cf6e8;      rom[197]=32'h3f4e823a;      rom[198]=32'h3f500968;      rom[199]=32'h3f518c53;
+      rom[200]=32'h3f530add;      rom[201]=32'h3f5484e9;      rom[202]=32'h3f55fa59;      rom[203]=32'h3f576b11;      rom[204]=32'h3f58d6f4;      rom[205]=32'h3f5a3de5;      rom[206]=32'h3f5b9fc8;      rom[207]=32'h3f5cfc82;
+      rom[208]=32'h3f5e53f8;      rom[209]=32'h3f5fa60d;      rom[210]=32'h3f60f2a7;      rom[211]=32'h3f6239ab;      rom[212]=32'h3f637b01;      rom[213]=32'h3f64b68e;      rom[214]=32'h3f65ec38;      rom[215]=32'h3f671be7;
+      rom[216]=32'h3f684583;      rom[217]=32'h3f6968f3;      rom[218]=32'h3f6a8620;      rom[219]=32'h3f6b9cf3;      rom[220]=32'h3f6cad56;      rom[221]=32'h3f6db731;      rom[222]=32'h3f6eba70;      rom[223]=32'h3f6fb6fe;
+      rom[224]=32'h3f70acc5;      rom[225]=32'h3f719bb2;      rom[226]=32'h3f7283b1;      rom[227]=32'h3f7364af;      rom[228]=32'h3f743e99;      rom[229]=32'h3f75115e;      rom[230]=32'h3f75dced;      rom[231]=32'h3f76a133;
+      rom[232]=32'h3f775e22;      rom[233]=32'h3f7813a9;      rom[234]=32'h3f78c1ba;      rom[235]=32'h3f796845;      rom[236]=32'h3f7a073e;      rom[237]=32'h3f7a9e97;      rom[238]=32'h3f7b2e43;      rom[239]=32'h3f7bb637;
+      rom[240]=32'h3f7c3666;      rom[241]=32'h3f7caec7;      rom[242]=32'h3f7d1f4f;      rom[243]=32'h3f7d87f5;      rom[244]=32'h3f7de8b0;      rom[245]=32'h3f7e4178;      rom[246]=32'h3f7e9246;      rom[247]=32'h3f7edb12;
+      rom[248]=32'h3f7f1bd7;      rom[249]=32'h3f7f5490;      rom[250]=32'h3f7f8537;      rom[251]=32'h3f7fadc8;      rom[252]=32'h3f7fce41;      rom[253]=32'h3f7fe69d;      rom[254]=32'h3f7ff6dc;      rom[255]=32'h3f7ffefc;
+      rom[256]=32'h3f7ffefc;      rom[257]=32'h3f7ff6dc;      rom[258]=32'h3f7fe69d;      rom[259]=32'h3f7fce41;      rom[260]=32'h3f7fadc8;      rom[261]=32'h3f7f8537;      rom[262]=32'h3f7f5490;      rom[263]=32'h3f7f1bd7;
+      rom[264]=32'h3f7edb12;      rom[265]=32'h3f7e9246;      rom[266]=32'h3f7e4178;      rom[267]=32'h3f7de8b0;      rom[268]=32'h3f7d87f5;      rom[269]=32'h3f7d1f4f;      rom[270]=32'h3f7caec7;      rom[271]=32'h3f7c3666;
+      rom[272]=32'h3f7bb637;      rom[273]=32'h3f7b2e43;      rom[274]=32'h3f7a9e97;      rom[275]=32'h3f7a073e;      rom[276]=32'h3f796845;      rom[277]=32'h3f78c1ba;      rom[278]=32'h3f7813a9;      rom[279]=32'h3f775e22;
+      rom[280]=32'h3f76a133;      rom[281]=32'h3f75dced;      rom[282]=32'h3f75115e;      rom[283]=32'h3f743e99;      rom[284]=32'h3f7364af;      rom[285]=32'h3f7283b1;      rom[286]=32'h3f719bb2;      rom[287]=32'h3f70acc5;
+      rom[288]=32'h3f6fb6fe;      rom[289]=32'h3f6eba70;      rom[290]=32'h3f6db731;      rom[291]=32'h3f6cad56;      rom[292]=32'h3f6b9cf3;      rom[293]=32'h3f6a8620;      rom[294]=32'h3f6968f3;      rom[295]=32'h3f684583;
+      rom[296]=32'h3f671be7;      rom[297]=32'h3f65ec38;      rom[298]=32'h3f64b68e;      rom[299]=32'h3f637b01;      rom[300]=32'h3f6239ab;      rom[301]=32'h3f60f2a7;      rom[302]=32'h3f5fa60d;      rom[303]=32'h3f5e53f8;
+      rom[304]=32'h3f5cfc82;      rom[305]=32'h3f5b9fc8;      rom[306]=32'h3f5a3de5;      rom[307]=32'h3f58d6f4;      rom[308]=32'h3f576b11;      rom[309]=32'h3f55fa59;      rom[310]=32'h3f5484e9;      rom[311]=32'h3f530add;
+      rom[312]=32'h3f518c53;      rom[313]=32'h3f500968;      rom[314]=32'h3f4e823a;      rom[315]=32'h3f4cf6e8;      rom[316]=32'h3f4b678e;      rom[317]=32'h3f49d44c;      rom[318]=32'h3f483d40;      rom[319]=32'h3f46a289;
+      rom[320]=32'h3f450445;      rom[321]=32'h3f436294;      rom[322]=32'h3f41bd95;      rom[323]=32'h3f401567;      rom[324]=32'h3f3e6a29;      rom[325]=32'h3f3cbbfa;      rom[326]=32'h3f3b0afb;      rom[327]=32'h3f39574b;
+      rom[328]=32'h3f37a109;      rom[329]=32'h3f35e856;      rom[330]=32'h3f342d50;      rom[331]=32'h3f327017;      rom[332]=32'h3f30b0cb;      rom[333]=32'h3f2eef8c;      rom[334]=32'h3f2d2c79;      rom[335]=32'h3f2b67b2;
+      rom[336]=32'h3f29a156;      rom[337]=32'h3f27d985;      rom[338]=32'h3f26105d;      rom[339]=32'h3f2445ff;      rom[340]=32'h3f227a89;      rom[341]=32'h3f20ae1a;      rom[342]=32'h3f1ee0d1;      rom[343]=32'h3f1d12cd;
+      rom[344]=32'h3f1b442b;      rom[345]=32'h3f19750b;      rom[346]=32'h3f17a58b;      rom[347]=32'h3f15d5c8;      rom[348]=32'h3f1405e0;      rom[349]=32'h3f1235f2;      rom[350]=32'h3f106618;      rom[351]=32'h3f0e9672;
+      rom[352]=32'h3f0cc71c;      rom[353]=32'h3f0af831;      rom[354]=32'h3f0929cf;      rom[355]=32'h3f075c12;      rom[356]=32'h3f058f14;      rom[357]=32'h3f03c2f1;      rom[358]=32'h3f01f7c4;      rom[359]=32'h3f002da7;
+      rom[360]=32'h3efcc96c;      rom[361]=32'h3ef93a14;      rom[362]=32'h3ef5ad78;      rom[363]=32'h3ef223cc;      rom[364]=32'h3eee9d41;      rom[365]=32'h3eeb1a07;      rom[366]=32'h3ee79a50;      rom[367]=32'h3ee41e4b;
+      rom[368]=32'h3ee0a625;      rom[369]=32'h3edd320d;      rom[370]=32'h3ed9c22f;      rom[371]=32'h3ed656b8;      rom[372]=32'h3ed2efd2;      rom[373]=32'h3ecf8da9;      rom[374]=32'h3ecc3064;      rom[375]=32'h3ec8d82d;
+      rom[376]=32'h3ec5852b;      rom[377]=32'h3ec23785;      rom[378]=32'h3ebeef60;      rom[379]=32'h3ebbace2;      rom[380]=32'h3eb8702d;      rom[381]=32'h3eb53965;      rom[382]=32'h3eb208ac;      rom[383]=32'h3eaede22;
+      rom[384]=32'h3eabb9e8;      rom[385]=32'h3ea89c1c;      rom[386]=32'h3ea584dd;      rom[387]=32'h3ea27446;      rom[388]=32'h3e9f6a76;      rom[389]=32'h3e9c6785;      rom[390]=32'h3e996b8f;      rom[391]=32'h3e9676ac;
+      rom[392]=32'h3e9388f4;      rom[393]=32'h3e90a27f;      rom[394]=32'h3e8dc361;      rom[395]=32'h3e8aebb1;      rom[396]=32'h3e881b82;      rom[397]=32'h3e8552e7;      rom[398]=32'h3e8291f3;      rom[399]=32'h3e7fb16b;
+      rom[400]=32'h3e7a4e7e;      rom[401]=32'h3e74fb3e;      rom[402]=32'h3e6fb7c7;      rom[403]=32'h3e6a8432;      rom[404]=32'h3e656098;      rom[405]=32'h3e604d10;      rom[406]=32'h3e5b49ad;      rom[407]=32'h3e565683;
+      rom[408]=32'h3e5173a1;      rom[409]=32'h3e4ca117;      rom[410]=32'h3e47def2;      rom[411]=32'h3e432d3c;      rom[412]=32'h3e3e8c00;      rom[413]=32'h3e39fb44;      rom[414]=32'h3e357b0f;      rom[415]=32'h3e310b63;
+      rom[416]=32'h3e2cac45;      rom[417]=32'h3e285db4;      rom[418]=32'h3e241fb0;      rom[419]=32'h3e1ff235;      rom[420]=32'h3e1bd540;      rom[421]=32'h3e17c8cb;      rom[422]=32'h3e13cccd;      rom[423]=32'h3e0fe140;
+      rom[424]=32'h3e0c0617;      rom[425]=32'h3e083b47;      rom[426]=32'h3e0480c3;      rom[427]=32'h3e00d67d;      rom[428]=32'h3dfa78c8;      rom[429]=32'h3df364cd;      rom[430]=32'h3dec70e4;      rom[431]=32'h3de59ce7;
+      rom[432]=32'h3ddee8a9;      rom[433]=32'h3dd85400;      rom[434]=32'h3dd1debc;      rom[435]=32'h3dcb88ab;      rom[436]=32'h3dc5519b;      rom[437]=32'h3dbf3956;      rom[438]=32'h3db93fa5;      rom[439]=32'h3db3644f;
+      rom[440]=32'h3dada719;      rom[441]=32'h3da807c5;      rom[442]=32'h3da28616;      rom[443]=32'h3d9d21cc;      rom[444]=32'h3d97daa4;      rom[445]=32'h3d92b05c;      rom[446]=32'h3d8da2b0;      rom[447]=32'h3d88b159;
+      rom[448]=32'h3d83dc12;      rom[449]=32'h3d7e4524;      rom[450]=32'h3d750922;      rom[451]=32'h3d6c0388;      rom[452]=32'h3d6333c3;      rom[453]=32'h3d5a993a;      rom[454]=32'h3d523357;      rom[455]=32'h3d4a017f;
+      rom[456]=32'h3d420319;      rom[457]=32'h3d3a3789;      rom[458]=32'h3d329e32;      rom[459]=32'h3d2b367a;      rom[460]=32'h3d23ffc2;      rom[461]=32'h3d1cf96e;      rom[462]=32'h3d1622e1;      rom[463]=32'h3d0f7b7d;
+      rom[464]=32'h3d0902a7;      rom[465]=32'h3d02b7c1;      rom[466]=32'h3cf93462;      rom[467]=32'h3ced52b6;      rom[468]=32'h3ce1c94b;      rom[469]=32'h3cd696ef;      rom[470]=32'h3ccbba73;      rom[471]=32'h3cc132a9;
+      rom[472]=32'h3cb6fe69;      rom[473]=32'h3cad1c8b;      rom[474]=32'h3ca38bee;      rom[475]=32'h3c9a4b71;      rom[476]=32'h3c9159fb;      rom[477]=32'h3c88b674;      rom[478]=32'h3c805fcb;      rom[479]=32'h3c70a9e7;
+      rom[480]=32'h3c6129ca;      rom[481]=32'h3c523d3c;      rom[482]=32'h3c43e243;      rom[483]=32'h3c3616f1;      rom[484]=32'h3c28d966;      rom[485]=32'h3c1c27cd;      rom[486]=32'h3c10005e;      rom[487]=32'h3c046161;
+      rom[488]=32'h3bf29253;      rom[489]=32'h3bdd6c33;      rom[490]=32'h3bc94d45;      rom[491]=32'h3bb6328a;      rom[492]=32'h3ba41923;      rom[493]=32'h3b92fe4d;      rom[494]=32'h3b82df6a;      rom[495]=32'h3b6773f1;
+      rom[496]=32'h3b4b1736;      rom[497]=32'h3b30a42b;      rom[498]=32'h3b18169b;      rom[499]=32'h3b016a99;      rom[500]=32'h3ad938fd;      rom[501]=32'h3ab351d7;      rom[502]=32'h3a911993;      rom[503]=32'h3a65152c;
+      rom[504]=32'h3a2f3fb1;      rom[505]=32'h3a00a9ce;      rom[506]=32'h39b29795;      rom[507]=32'h39647c63;      rom[508]=32'h3900796a;      rom[509]=32'h3864561f;      rom[510]=32'h37644c8d;      rom[511]=32'h00000000;
+   end
+   always @(posedge clk) out<=rom[rd];
+
+endmodule

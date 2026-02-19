@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# Vivado v2017.3.1 (64-bit)
+# SW Build 2035080 on Fri Oct 20 14:20:01 MDT 2017
+# IP Build 2034413 on Fri Oct 20 15:56:25 MDT 2017
+# Start of session at: Thu Jun 21 15:48:43 2018
+# Process ID: 11232
+# Current directory: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14116 D:\Xilinx\Projects_Xilinx\detect_lfst_kintex\detect_lfst_kintex.xpr
+# Log file: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex/vivado.log
+# Journal file: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex\vivado.jou
+#-----------------------------------------------------------
+Sourcing tcl script 'C:/Users/admin/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+40 Beta devices matching pattern found, 0 enabled.
+start_gui
+open_project D:/Xilinx/Projects_Xilinx/detect_lfst_kintex/detect_lfst_kintex.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2017.3/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 875.367 ; gain = 50.012
+update_compile_order -fileset sources_1
+open_hw
+connect_hw_server
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+INFO: [Labtools 27-2058] connect_hw_server command cancelled.
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:29 . Memory (MB): peak = 877.621 ; gain = 0.000
+INFO: [Common 17-344] 'connect_hw_server' was cancelled
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jun 21 15:49:50 2018...

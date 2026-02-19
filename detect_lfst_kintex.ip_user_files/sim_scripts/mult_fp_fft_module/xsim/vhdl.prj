@@ -1,0 +1,4 @@
+vhdl xil_defaultlib  \
+"../../../../detect_lfst_kintex.srcs/sources_1/new/fft/math/mult_fp_fft_module/sim/mult_fp_fft_module.vhd" \
+
+nosort

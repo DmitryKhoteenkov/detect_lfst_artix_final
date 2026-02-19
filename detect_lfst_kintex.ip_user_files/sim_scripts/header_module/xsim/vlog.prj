@@ -1,0 +1,6 @@
+verilog xil_defaultlib  \
+"../../../../detect_lfst_kintex.srcs/sources_1/ip/header_module/sim/header_module.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2016.3 (64-bit)
+# SW Build 1682563 on Mon Oct 10 19:07:27 MDT 2016
+# IP Build 1681267 on Mon Oct 10 21:28:31 MDT 2016
+# Start of session at: Tue Aug 10 17:20:15 2021
+# Process ID: 7784
+# Current directory: G:/Решетка 192 микрофона/Xilinx/detect_lfst_artix_final
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10896 G:\Решетка 192 микрофона\Xilinx\detect_lfst_artix_final\detect_lfst_kintex.xpr
+# Log file: G:/Решетка 192 микрофона/Xilinx/detect_lfst_artix_final/vivado.log
+# Journal file: G:/Решетка 192 микрофона/Xilinx/detect_lfst_artix_final\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {G:/Решетка 192 микрофона/Xilinx/detect_lfst_artix_final/detect_lfst_kintex.xpr}

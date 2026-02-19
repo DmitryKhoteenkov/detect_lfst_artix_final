@@ -1,0 +1,1770 @@
+/*
+
+Xilinx Vivado v2017.3.1 (64-bit) [Major: 2017, Minor: 3]
+SW Build: 2035080 on Fri Oct 20 14:20:01 MDT 2017
+IP Build: 2034413 on Fri Oct 20 15:56:25 MDT 2017
+
+Process ID: 16972
+License: Customer
+
+Current time: 	Wed Jul 04 18:44:26 GMT+03:00 2018
+Time zone: 	GMT+03:00 (GMT+03:00)
+
+OS: Windows 7
+OS Version: 6.1
+OS Architecture: amd64
+Available processors (cores): 4
+
+Screen size: 1920x1080
+Screen resolution (DPI): 96
+Available screens: 2
+Available disk space: 3 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+
+Java version: 	1.8.0_112 64-bit
+Java home: 	D:/Xilinx/Vivado/2017.3/tps/win64/jre
+JVM executable location: 	D:/Xilinx/Vivado/2017.3/tps/win64/jre/bin/java.exe
+
+User name: 	admin
+User home directory: C:/Users/admin
+User working directory: d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final
+User country: 	RU
+User language: 	ru
+User locale: 	ru_RU
+
+RDI_BASEROOT: D:/Xilinx/Vivado
+HDI_APPROOT: D:/Xilinx/Vivado/2017.3
+RDI_DATADIR: D:/Xilinx/Vivado/2017.3/data
+RDI_BINDIR: D:/Xilinx/Vivado/2017.3/bin
+
+User preferences location: C:/Users/admin/AppData/Roaming/Xilinx/Vivado
+Vivado preferences directory: C:/Users/admin/AppData/Roaming/Xilinx/Vivado/2017.3/vivado.xml
+Vivado layouts directory: C:/Users/admin/AppData/Roaming/Xilinx/Vivado/2017.3/layouts
+PlanAhead jar file location: 	D:/Xilinx/Vivado/2017.3/lib/classes/planAhead.jar
+Vivado log file location: 	d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/vivado.log
+Vivado journal file location: 	d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/vivado.jou
+Engine tmp dir: 	d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC
+
+GUI allocated memory:	177 MB
+GUI max memory:		3,052 MB
+Engine allocated memory: 690 MB
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// TclEventType: PROJECT_OPEN_DIALOG
+// Tcl Message: Sourcing tcl script 'C:/Users/admin/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl' 40 Beta devices matching pattern found, 0 enabled. 
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 41 MB (+40194kb) [00:00:04]
+// [Engine Memory]: 564 MB (+439872kb) [00:00:04]
+// Opening Vivado Project: D:\Xilinx\Projects_Xilinx\detect_lfst_artix_final\detect_lfst_kintex.xpr. Version: Vivado v2017.3.1 
+// bs (cl):  Open Project : addNotify
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: FILE_SET_CHANGE
+// [GUI Memory]: 47 MB (+4964kb) [00:00:07]
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 50 MB (+301kb) [00:00:08]
+// [Engine Memory]: 615 MB (+24043kb) [00:00:08]
+// [GUI Memory]: 55 MB (+1953kb) [00:00:09]
+// [GUI Memory]: 58 MB (+1029kb) [00:00:09]
+// [Engine Memory]: 659 MB (+14025kb) [00:00:09]
+// [GUI Memory]: 64 MB (+3282kb) [00:00:10]
+// [GUI Memory]: 71 MB (+3796kb) [00:00:10]
+// Tcl Message: open_project D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.xpr 
+// Tcl Message: INFO: [Project 1-313] Project file moved from 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final' since last save. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2017.3/data/ip'. 
+// HMemoryUtils.trashcanNow. Engine heap size: 695 MB. GUI used memory: 48 MB. Current time: 7/4/18 6:44:26 PM GMT+03:00
+// Project name: detect_lfst_kintex; location: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final; part: xc7a200tfbg484-2
+// [Engine Memory]: 698 MB (+6537kb) [00:00:11]
+// Tcl Message: open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:06 . Memory (MB): peak = 893.180 ; gain = 86.172 
+dismissDialog("Open Project"); // bs (cl)
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// Tcl Message: update_compile_order -fileset sources_1 
+// Elapsed time: 40 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v)]", 1, true); // B (D, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v)]", 1, true); // B (D, cl) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v), pll : pll_module (pll_module.xci)]", 2, false, false, false, false, false, true); // B (D, cl) - Double Click
+// Launch External Editor: 'd:/notepad++/notepad++.exe "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/new/main.v" -n5'
+// [GUI Memory]: 77 MB (+1755kb) [00:00:53]
+// [GUI Memory]: 85 MB (+5062kb) [00:00:57]
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 20, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// x (cl): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Synthesis is Out-of-date"); // x (cl)
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// bs (cl):  Generate Bitstream : addNotify
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Wed Jul  4 18:45:17 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log [Wed Jul  4 18:45:17 2018] Launched impl_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/impl_1/runme.log 
+// [GUI Memory]: 91 MB (+1144kb) [00:01:02]
+dismissDialog("Generate Bitstream"); // bs (cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 723 MB. GUI used memory: 48 MB. Current time: 7/4/18 6:47:00 PM GMT+03:00
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// [GUI Memory]: 96 MB (+525kb) [00:08:28]
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 489 seconds
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "7 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+// [Engine Memory]: 734 MB (+131kb) [00:09:12]
+// HMemoryUtils.trashcanNow. Engine heap size: 743 MB. GUI used memory: 48 MB. Current time: 7/4/18 6:53:30 PM GMT+03:00
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4, true); // ah (O, cl) - Node
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// Elapsed time: 17 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-350] instance 'xadc' of module 'xadc_module' requires 9 connections, but only 1 given [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/new/main.v:36]. ]", 3, false); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4, true); // ah (O, cl) - Node
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// Elapsed time: 31 seconds
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 6); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 6); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4); // ah (O, cl)
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "11 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 5); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design, DRC, Netlist, Port, Required Buf, IO Instance, [DRC RPBF-3] IO port buffering is incomplete: Device port DATA[0] expects both input and output buffering but the buffers are incomplete.. ]", 12, true); // ah (O, cl) - Node
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design, DRC, Netlist, Port, Required Buf, IO Instance, [DRC RPBF-3] IO port buffering is incomplete: Device port DATA[0] expects both input and output buffering but the buffers are incomplete.. ]", 12, true, false, false, false, true, false); // ah (O, cl) - Popup Trigger - Node
+selectMenu(PAResourceItoN.MsgTreePanel_MESSAGE_SEVERITY, "Message Severity"); // Z (K, Popup.HeavyWeightWindow)
+// Elapsed time: 63 seconds
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design]", 6); // ah (O, cl)
+// Elapsed time: 13 seconds
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Place Design]", 7); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation]", 2); // ah (O, cl)
+// TclEventType: RUN_COMPLETED
+// [GUI Memory]: 101 MB (+1064kb) [00:28:50]
+// ah (cl): Bitstream Generation Completed: addNotify
+// Elapsed time: 972 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// bs (cl):  Open Implemented Design : addNotify
+// Tcl Message: open_run impl_1 
+// [Engine Memory]: 829 MB (+61579kb) [00:28:59]
+// HMemoryUtils.trashcanNow. Engine heap size: 838 MB. GUI used memory: 47 MB. Current time: 7/4/18 7:13:15 PM GMT+03:00
+// [Engine Memory]: 918 MB (+49420kb) [00:29:04]
+// [Engine Memory]: 1,218 MB (+266753kb) [00:29:09]
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: POWER_CNS_STALE
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// HMemoryUtils.trashcanNow. Engine heap size: 1,273 MB. GUI used memory: 47 MB. Current time: 7/4/18 7:13:30 PM GMT+03:00
+// [Engine Memory]: 1,307 MB (+29493kb) [00:29:19]
+// [Engine Memory]: 1,762 MB (+408701kb) [00:29:24]
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// HMemoryUtils.trashcanNow. Engine heap size: 1,844 MB. GUI used memory: 47 MB. Current time: 7/4/18 7:13:45 PM GMT+03:00
+// [Engine Memory]: 1,869 MB (+20139kb) [00:29:34]
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 1,869 MB. GUI used memory: 46 MB. Current time: 7/4/18 7:13:51 PM GMT+03:00
+// TclEventType: DESIGN_NEW
+// [Engine Memory]: 1,967 MB (+4145kb) [00:29:38]
+// Device: addNotify
+// DeviceView Instantiated
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 4142 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2017.3.1 INFO: [Device 21-403] Loading part xc7a200tfbg484-2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main_board.xdc] Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main_board.xdc] Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main_early.xdc] 
+// Tcl Message: INFO: [Timing 38-35] Done setting XDC timing constraints. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc:57] INFO: [Timing 38-2] Deriving generated clocks [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc:57] 
+// Tcl Message: get_clocks: Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 2022.953 ; gain = 613.910 
+// Tcl Message: INFO: [Timing 38-2] Deriving generated clocks [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xdc:57] 
+// Tcl Message: Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main_early.xdc] Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main.xdc] 
+// Tcl Message: Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/.Xil/Vivado-16972-Alex-PC/dcp1/main.xdc] Reading XDEF placement. Reading placer database... Reading XDEF routing. 
+// Tcl Message: Read XDEF File: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2117.637 ; gain = 89.613 
+// Tcl Message: Restored from archive | CPU: 7.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2117.637 ; gain = 89.613 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 51 instances were transformed.   RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 51 instances  
+// ExpRunCommands.openImplResults elapsed time: 44.5s
+// TclEventType: DRC_ADDED
+// Device view-level: 0,0
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Tcl Message: open_run: Time (s): cpu = 00:00:52 ; elapsed = 00:00:44 . Memory (MB): peak = 2217.902 ; gain = 1277.535 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// [GUI Memory]: 108 MB (+1360kb) [00:29:40]
+// [GUI Memory]: 113 MB (+57kb) [00:29:40]
+// [Engine Memory]: 2,081 MB (+16128kb) [00:29:40]
+// TclEventType: POWER_UPDATED
+// [GUI Memory]: 121 MB (+1871kb) [00:29:42]
+// [GUI Memory]: 140 MB (+13334kb) [00:29:43]
+// [GUI Memory]: 148 MB (+1496kb) [00:29:44]
+// [GUI Memory]: 156 MB (+533kb) [00:29:44]
+// [Engine Memory]: 2,191 MB (+6683kb) [00:29:46]
+// TclEventType: TIMING_SUMMARY_UPDATED
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgd elapsed time: 11.2s
+// 'dM' command handler elapsed time: 55 seconds
+// [GUI Memory]: 169 MB (+5313kb) [00:29:49]
+// Device view-level: 0,0
+// [Engine Memory]: 2,302 MB (+1938kb) [00:29:49]
+// Elapsed time: 55 seconds
+dismissDialog("Open Implemented Design"); // bs (cl)
+// [GUI Memory]: 178 MB (+557kb) [00:29:52]
+// Elapsed time: 11 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths]", 5, true); // a (O, cl) - Node
+selectTable(PAResourceItoN.IntraClocksSectionPanel_INTRA_CLOCKS_SECTION_TABLE, "CLK_FT245 ; rise - rise ; 8.63 ; 0 ; 0 ; 8 ; rise - rise ; 1.997 ; 0 ; 0 ; 8 ; 5.333 ; 0 ; 0 ; 1", 6, "CLK_FT245", 0); // u (O, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (au)
+// 'p' command handler elapsed time: 3 seconds
+dismissDialog("Report Timing"); // au (cl)
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis]", 1); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+messagesViewCrossProbe(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "src;-;D:\Xilinx\Projects_Xilinx\detect_lfst_artix_final\detect_lfst_kintex.srcs\constrs_1\new\main.xdc;-;;-;16;-;line;-;186;-;;-;16;-;"); // ah (O, cl)
+// Launch External Editor: 'd:/notepad++/notepad++.exe "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc" -n186'
+// [GUI Memory]: 189 MB (+2594kb) [00:30:37]
+// Elapsed time: 11 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(PAResourceEtoH.FromTargetSpecifierPanel_SPECIFY_START_POINTS, (String) null); // q (K, au)
+// p (cl): Specify Start Points: addNotify
+selectComboBox(PAResourceEtoH.GetObjectsDialog_FIND, "I/O Ports", 3); // e (C, p)
+selectButton(PAResourceEtoH.GetObjectsDialog_FIND, "Find"); // a (i, p)
+// bs (p):  Find Names : addNotify
+dismissDialog("Find Names"); // bs (p)
+selectList(RDIResource.HDualList_FIND_RESULTS, "RXF_N", 13); // f (c, p)
+selectList(RDIResource.HDualList_FIND_RESULTS, "RXF_N", 13, false, false, false, false, true); // f (c, p) - Double Click
+selectButton(PAResourceEtoH.GetObjectsPanel_APPEND, "Append"); // a (p)
+dismissDialog("Specify Start Points"); // p (cl)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 15 seconds
+dismissDialog("Report Timing"); // au (cl)
+// TclEventType: TIMING_RESULTS_STALE
+// bs (cl):  Report Timing : addNotify
+// Tcl Message: report_timing -from [get_ports RXF_N] -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_1 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// TclEventType: REPORT_TIMING_UPDATED
+// Tcl Message: INFO: [Timing 38-78] ReportTimingParams: -from_pins  -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// Tcl Message: report_timing: Time (s): cpu = 00:00:20 ; elapsed = 00:00:11 . Memory (MB): peak = 2610.531 ; gain = 15.535 
+// Elapsed time: 11 seconds
+dismissDialog("Report Timing"); // bs (cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,367 MB. GUI used memory: 145 MB. Current time: 7/4/18 7:15:30 PM GMT+03:00
+// PAPropertyPanels.initPanels (Path 14) elapsed time: 0.5s
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 14 ; 3.1696858 ; 2 ; 2 ; 4 ; RXF_N ; ft245/oe_reg_lopt_replica/D ; 2.6714747 ; 1.4967589 ; 1.1747172 ; 56.02739 ; 43.97261 ; 16.667 ; CLK_FT245 ; clk_out1_pll_ft245_module ;  ; -1.5262338", 3, "ft245/oe_reg_lopt_replica/D", 6, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "Path 17", 0, false); // j (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,367 MB. GUI used memory: 144 MB. Current time: 7/4/18 7:15:39 PM GMT+03:00
+selectButton(PAResourceCommand.PACommandNames_SCHEMATIC, "TimingPathsResultPanel_run_schematic"); // B (f, cl)
+// Run Command: PAResourceCommand.PACommandNames_SCHEMATIC
+// Schematic: addNotify
+// Elapsed time: 10 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Hold]", 4, false); // C (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,404 MB. GUI used memory: 148 MB. Current time: 7/4/18 7:16:05 PM GMT+03:00
+// [GUI Memory]: 199 MB (+221kb) [00:31:54]
+// [Engine Memory]: 2,429 MB (+11996kb) [00:31:56]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,471 MB. GUI used memory: 179 MB. Current time: 7/4/18 7:16:13 PM GMT+03:00
+// [GUI Memory]: 209 MB (+59kb) [00:32:04]
+// Elapsed time: 16 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Setup]", 3, false); // C (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "RXF_N", 5, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "RXF_N", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// [GUI Memory]: 220 MB (+315kb) [00:32:09]
+// [GUI Memory]: 231 MB (+364kb) [00:32:11]
+// [GUI Memory]: 243 MB (+287kb) [00:32:12]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,472 MB. GUI used memory: 194 MB. Current time: 7/4/18 7:16:28 PM GMT+03:00
+// Elapsed time: 13 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Hold]", 4, false); // C (O, cl)
+// [GUI Memory]: 258 MB (+2810kb) [00:32:22]
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 196 MB. Current time: 7/4/18 7:16:45 PM GMT+03:00
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "Timing Exception", 0); // C (p, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 180 MB. Current time: 7/4/18 7:16:52 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 174 MB. Current time: 7/4/18 7:16:57 PM GMT+03:00
+// Elapsed time: 13 seconds
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 169 MB. Current time: 7/5/18 10:11:43 AM GMT+03:00
+// Elapsed time: 53902 seconds
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "Path 5", 0, false); // j (O, cl)
+closeView(PAResourceOtoP.PAViews_SCHEMATIC, "Schematic"); // f
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "1.9966959", 1, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "1.9966959", 1, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 162 MB. Current time: 7/5/18 10:15:43 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 160 MB. Current time: 7/5/18 10:15:43 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 167 MB. Current time: 7/5/18 10:15:45 AM GMT+03:00
+// Elapsed time: 13 seconds
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+// Elapsed time: 43 seconds
+selectTab((HResource) null, (HResource) null, "Timing", 8); // aF (Q, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, General Information]", 0, false); // C (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, General Information]", 0, false); // C (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Settings]", 1, false); // C (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Hold]", 4, false); // C (O, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING_SUMMARY, "Report Timing Summary..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING_SUMMARY
+// aF (cl): Report Timing Summary: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (aF)
+dismissDialog("Report Timing Summary"); // aF (cl)
+// TclEventType: TIMING_RESULTS_STALE
+// bs (cl):  Report Timing Summary : addNotify
+// Tcl Message: report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_2 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// TclEventType: TIMING_SUMMARY_UPDATED
+// Tcl Message: report_timing_summary: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 2739.887 ; gain = 0.000 
+dismissDialog("Report Timing Summary"); // bs (cl)
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing]", 4); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing, no_output_delay]", 10, false); // a (O, cl)
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "SCK ; Medium", 1, "SCK", 0, false); // j (O, cl)
+// Elapsed time: 11 seconds
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0, "Ports with no output delay but user has a false path constraint (1)", 0, true); // j (O, cl) - Node
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "SCK ; Medium", 1, "SCK", 0, false); // j (O, cl)
+expandTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "SCK ; Medium", 1); // j (O, cl)
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "SCK ; Medium", 1, "SCK", 0, false, false, false, false, false, true); // j (O, cl) - Double Click
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0, "Ports with no output delay but user has a false path constraint (1)", 0, true); // j (O, cl) - Node
+collapseTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0); // j (O, cl)
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0, "Ports with no output delay but user has a false path constraint (1)", 0, true, false, false, false, false, true); // j (O, cl) - Double Click - Node
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0, "Ports with no output delay but user has a false path constraint (1)", 0, true); // j (O, cl) - Node
+expandTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0); // j (O, cl)
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "Ports with no output delay but user has a false path constraint (1) ; Medium", 0, "Ports with no output delay but user has a false path constraint (1)", 0, true, false, false, false, false, true); // j (O, cl) - Double Click - Node
+selectTreeTable(PAResourceAtoD.CheckTimingResultTreeTablePanel_CHECK_TIMING_RESULT_TREE_TABLE, "SCK ; Medium", 1, "Medium", 1, false); // j (O, cl)
+// Elapsed time: 12 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, User Ignored Paths]", 20, true); // a (O, cl) - Node
+// Elapsed time: 21 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Unconstrained Paths]", 21, true); // a (O, cl) - Node
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 190 MB. Current time: 7/5/18 10:18:04 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 183 MB. Current time: 7/5/18 10:18:05 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 190 MB. Current time: 7/5/18 10:18:30 AM GMT+03:00
+// Elapsed time: 37 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // k (j, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 174 MB. Current time: 7/5/18 10:41:43 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 165 MB. Current time: 7/5/18 11:11:43 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 11:41:43 AM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 12:11:44 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 12:41:44 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 165 MB. Current time: 7/5/18 1:40:37 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 2:10:38 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 2:40:38 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 165 MB. Current time: 7/5/18 3:10:38 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 164 MB. Current time: 7/5/18 3:40:39 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 165 MB. Current time: 7/5/18 4:10:39 PM GMT+03:00
+// Elapsed time: 21143 seconds
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// Elapsed time: 21 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+messagesViewCrossProbe(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "src;-;D:\Xilinx\Projects_Xilinx\detect_lfst_artix_final\detect_lfst_kintex.srcs\constrs_1\new\main.xdc;-;;-;16;-;line;-;186;-;;-;16;-;"); // ah (O, cl)
+// Launch External Editor: 'd:/notepad++/notepad++.exe "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc" -n186'
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 234 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 31, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// x (cl): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Synthesis is Out-of-date"); // x (cl)
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// 'ct' command handler elapsed time: 3 seconds
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// bs (cl):  Generate Bitstream : addNotify
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Thu Jul  5 16:15:17 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log [Thu Jul  5 16:15:17 2018] Launched impl_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bs (cl)
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 994 seconds
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "7 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false, false, false, false, true, false); // ah (O, cl) - Popup Trigger
+selectMenu(PAResourceItoN.MsgTreePanel_MESSAGE_SEVERITY, "Message Severity"); // Z (K, Popup.HeavyWeightWindow)
+// Elapsed time: 346 seconds
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "19 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design]", 6); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Place Design]", 7); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation]", 2); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1]", 3); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1, open_run impl_1. ]", 4); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1, open_run impl_1. ]", 4); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1, reset_run synth_1. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1, reset_run synth_1. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1]", 3); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Vivado Commands]", 0); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Vivado Commands]", 0); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis]", 1); // ah (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 169 MB. Current time: 7/5/18 4:40:40 PM GMT+03:00
+// TclEventType: RUN_COMPLETED
+// ah (cl): Bitstream Generation Completed: addNotify
+// Elapsed time: 181 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Bitstream Generation Completed"); // ah (cl)
+// Elapsed time: 1651 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design, Edit Timing Constraints]", 20, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_TIMING_CONSTRAINTS_WINDOW
+// Elapsed time: 12 seconds
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Maximum Delay (1)]", 22, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Multicycle Path (2)]", 21, false); // bh (O, cl)
+// Elapsed time: 17 seconds
+selectTable(PAResourceEtoH.EditXdcPanel_EDIT_FROM_THRU_TO_TABLE, "24 ; 1 ; hold ;  ; end ; false ; [get_ports RXF_N] ; rise/fall ; [Lui.views.R.f.c.b;@362375db ; [get_ports {DATA[*]}] ; rise/fall ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 1, "24", 0); // a (O, cl)
+selectTable(PAResourceEtoH.EditXdcPanel_EDIT_FROM_THRU_TO_TABLE, "24 ; 1 ; hold ;  ; end ; false ; [get_ports RXF_N] ; rise/fall ; [Lui.views.R.f.c.b;@362375db ; [get_ports {DATA[*]}] ; rise/fall ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 1, "24", 0, false, false, false, false, true); // a (O, cl) - Double Click
+// bJ (cl): Edit Set Multicycle Path: addNotify
+// Elapsed time: 20 seconds
+setSpinner(PAResourceItoN.MulticyclePathCreationPanel_SPECIFY_PATH_MULTIPLIER, "2"); // c (aS, bJ)
+setSpinner(PAResourceItoN.MulticyclePathCreationPanel_SPECIFY_PATH_MULTIPLIER, "1"); // c (aS, bJ)
+setSpinner(PAResourceItoN.MulticyclePathCreationPanel_SPECIFY_PATH_MULTIPLIER, "2"); // c (aS, bJ)
+setSpinner(PAResourceItoN.MulticyclePathCreationPanel_SPECIFY_PATH_MULTIPLIER, "1"); // c (aS, bJ)
+selectComboBox(PAResourceTtoZ.TargetSpecifierPanel_TRANSITION, "rise", 0); // v (a, bJ)
+selectComboBox(PAResourceTtoZ.TargetSpecifierPanel_TRANSITION, "rise/fall", 2); // v (a, bJ)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 173 MB. Current time: 7/5/18 5:10:40 PM GMT+03:00
+// Elapsed time: 14 seconds
+selectTab(PAResourceItoN.MulticyclePathCreationPanel_MULTICYCLE_PATH_CREATION_PANEL_TABBED, PAResourceItoN.MulticyclePathCreationPanel_OPTIONS, "Options", 1); // i (aS, bJ)
+// Elapsed time: 64 seconds
+selectCheckBox(PAResourceItoN.MulticyclePathCreationPanel_REMOVE_EXISTING_PATH_EXCEPTIONS_BEFORE, "Remove existing path exceptions before setting multicycle path", true); // g (i, bJ): TRUE
+// Elapsed time: 16 seconds
+selectButton(PAResourceTtoZ.XdcCreationDialog_REFERENCE, "Reference"); // a (bJ)
+// Tcl Command: 'set_multicycle_path -help'
+// bO (bJ): Command Reference: set_multicycle_path: addNotify
+// Elapsed time: 51 seconds
+typeControlKey(null, null, 'c'); // bP (O, bO)
+// Elapsed time: 511 seconds
+selectButton(RDIResource.BaseDialog_CLOSE, "Close"); // a (bO)
+dismissDialog("Command Reference: set_multicycle_path"); // bO (bJ)
+selectCheckBox(PAResourceItoN.MulticyclePathCreationPanel_REMOVE_EXISTING_PATH_EXCEPTIONS_BEFORE, "Remove existing path exceptions before setting multicycle path", false); // g (i, bJ): FALSE
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (bJ)
+dismissDialog("Edit Set Multicycle Path"); // bJ (cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Maximum Delay (1)]", 22, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Minimum Delay (1)]", 23, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Maximum Delay (1)]", 22, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Minimum Delay (1)]", 23, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set False Path (3)]", 20, false); // bh (O, cl)
+// Elapsed time: 13 seconds
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Case Analysis (0)]", 19, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Clocks (7), Set Input Jitter (2)]", 8, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Clocks (7), Create Generated Clock (1)]", 2, false); // bh (O, cl)
+// Elapsed time: 18 seconds
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Outputs (6), Set Output Delay (6)]", 14, false); // bh (O, cl)
+// Elapsed time: 16 seconds
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Exceptions (7), Set Case Analysis (0)]", 19, false); // bh (O, cl)
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (26), Clocks (7), Set Input Jitter (2)]", 8, false); // bh (O, cl)
+// Elapsed time: 16 seconds
+selectTable(PAResourceEtoH.EditSetInputJitterTablePanel_EDIT_SET_INPUT_JITTER_TABLE, "2 ; [get_clocks -of_objects [get_ports CLK_FT245]] ; 0.16699999999999998 ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc ; ft245/pll/inst ; ", 0, "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc", 3); // ad (O, cl)
+// Elapsed time: 37 seconds
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "24 ; set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1 ; ", 27, "set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1", 1, false); // A (O, cl)
+// Elapsed time: 22 seconds
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 7, "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc", 0, true); // A (O, cl) - Node
+// Elapsed time: 15 seconds
+selectTable(PAResourceEtoH.EditXdcPanel_EDIT_FROM_THRU_TO_TABLE, "24 ; 1 ; hold ;  ; end ; false ; [get_ports RXF_N] ; rise/fall ; [Lui.views.R.f.c.b;@362375db ; [get_ports {DATA[*]}] ; rise/fall ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 1, "24", 0); // a (O, cl)
+selectTable(PAResourceEtoH.EditXdcPanel_EDIT_FROM_THRU_TO_TABLE, "24 ; 1 ; hold ;  ; end ; false ; [get_ports RXF_N] ; rise/fall ; [Lui.views.R.f.c.b;@362375db ; [get_ports {DATA[*]}] ; rise/fall ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 1, "24", 0, false, false, false, false, true); // a (O, cl) - Double Click
+// bJ (cl): Edit Set Multicycle Path: addNotify
+// Elapsed time: 22 seconds
+selectTab(PAResourceItoN.MulticyclePathCreationPanel_MULTICYCLE_PATH_CREATION_PANEL_TABBED, PAResourceItoN.MulticyclePathCreationPanel_OPTIONS, "Options", 1); // i (aS, bJ)
+// Elapsed time: 77 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (bJ)
+dismissDialog("Edit Set Multicycle Path"); // bJ (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 3 seconds
+dismissDialog("Report Timing"); // au (cl)
+// TclEventType: REPORT_TIMING_UPDATED
+// Tcl Message: report_timing -from [get_ports RXF_N] -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_3 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -from_pins  -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "8.6297245", 1, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "8.6297245", 1, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 17 ; 8.6297245 ; 3 ; 2 ; 8 ; RXF_N ; DATA[3] ; 8.113602 ; 4.811752 ; 3.3018503 ; 59.304752 ; 40.695248 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 7, "8.6297245", 1, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 200 MB. Current time: 7/5/18 5:26:43 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 201 MB. Current time: 7/5/18 5:26:45 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 200 MB. Current time: 7/5/18 5:26:51 PM GMT+03:00
+// Elapsed time: 14 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Hold]", 4, false); // C (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 5 ; 1.9966959 ; 3 ; 2 ; 8 ; RXF_N ; DATA[4] ; 2.0873725 ; 1.097793 ; 0.98957944 ; 52.592102 ; 47.407898 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 7, "RXF_N", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 210 MB. Current time: 7/5/18 5:27:04 PM GMT+03:00
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "(clock CLK_FT245 rise edge) ; (r) 0.000 ; 0.000 ;  ; ", 0, "(r) 0.000", 1); // C (p, cl)
+selectTableHeader(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Incr (ns)", 1); // C (p, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 201 MB. Current time: 7/5/18 5:27:10 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 210 MB. Current time: 7/5/18 5:27:35 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 194 MB. Current time: 7/5/18 5:27:35 PM GMT+03:00
+// Elapsed time: 44 seconds
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "MultiCycle Path   Setup -end   2    Hold  -end   1", 1); // C (p, cl)
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "Timing Exception", 0); // C (p, cl)
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Name ; Path 5", 0, "Name", 0); // C (p, cl)
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "Timing Exception", 0); // C (p, cl)
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "Timing Exception", 0, false, false, false, false, true); // C (p, cl) - Double Click
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "MultiCycle Path   Setup -end   2    Hold  -end   1", 1); // C (p, cl)
+// Elapsed time: 41 seconds
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+// Elapsed time: 14 seconds
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+// Elapsed time: 22 seconds
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation]", 7); // ah (O, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 14, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_SYNTHESIS
+// x (cl): Run Synthesis: addNotify
+selectButton("PAResourceQtoS.RunRun_TASK_HAS_ALREADY_COMPLETED_AND_UP_TO_DATE_OK", "OK"); // JButton (A, G)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Run Synthesis"); // x (cl)
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bs (cl):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs synth_1 -jobs 4 
+// Tcl Message: [Thu Jul  5 17:29:39 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log 
+// 'k' command handler elapsed time: 4 seconds
+dismissDialog("Starting Design Runs"); // bs (cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // k (j, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1]", 0); // ah (O, cl)
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// ah (cl): Synthesis Completed: addNotify
+// Elapsed time: 603 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Synthesis Completed"); // ah (cl)
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 4, false); // ah (O, cl)
+collapseTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design]", 15); // u (O, cl)
+expandTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design]", 15); // u (O, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design, Constraints Wizard]", 16, false); // u (O, cl)
+// bs (cl):  Open Synthesized Design : addNotify
+// Tcl Message: open_run synth_1 -name synth_1 
+// Tcl Message: Design is defaulting to impl run constrset: constrs_1 Design is defaulting to synth run part: xc7a200tfbg484-2 
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: POWER_CNS_STALE
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 182 MB. Current time: 7/5/18 5:40:30 PM GMT+03:00
+// TclEventType: DESIGN_NEW
+// Device: addNotify
+// DeviceView Instantiated
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 4302 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2017.3.1 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: INFO: [Timing 38-35] Done setting XDC timing constraints. [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc:57] INFO: [Timing 38-2] Deriving generated clocks [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xdc:57] 
+// Tcl Message: INFO: [Timing 38-2] Deriving generated clocks [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xdc:57] 
+// Tcl Message: Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xdc] for cell 'pll/inst' Parsing XDC File [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc] 
+// Tcl Message: Finished Parsing XDC File [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc] 
+// Tcl Message: INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s). INFO: [Project 1-111] Unisim Transformation Summary:   A total of 58 instances were transformed.   RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 58 instances  
+// Device view-level: 0,0
+// Tcl Message: open_run: Time (s): cpu = 00:00:32 ; elapsed = 00:00:27 . Memory (MB): peak = 3193.875 ; gain = 453.988 
+// Run Command: PAResourceCommand.PACommandNames_TIMING_CONSTRAINTS_WIZARD
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// Tcl Command: 'create_clock -help'
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgd elapsed time: 1.6s
+// cC (cl): Timing Constraints Wizard: addNotify
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Device view-level: 0,0
+// Elapsed time: 27 seconds
+dismissDialog("Open Synthesized Design"); // bs (cl)
+selectButton("CANCEL", "Cancel"); // JButton (h, cC)
+dismissDialog("Timing Constraints Wizard"); // cC (cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design, Edit Timing Constraints]", 17, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_TIMING_CONSTRAINTS_WINDOW
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "34 ; set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1 ; ", 37, "set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1", 1, false); // A (O, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design, Report Timing Summary]", 19, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING_SUMMARY
+// aF (cl): Report Timing Summary: addNotify
+selectTab(PAResourceQtoS.ReportTimingSummaryDialog_REPORT_TIMING_SUMMARY_DIALOG_TABBED, PAResourceQtoS.ReportTimingSummaryDialog_ADVANCED, "Advanced", 1); // i (C, aF)
+selectTab(PAResourceQtoS.ReportTimingSummaryDialog_REPORT_TIMING_SUMMARY_DIALOG_TABBED, PAResourceTtoZ.TimingDialogUtils_TIMER_SETTINGS, "Timer Settings", 2); // i (C, aF)
+selectTab(PAResourceQtoS.ReportTimingSummaryDialog_REPORT_TIMING_SUMMARY_DIALOG_TABBED, PAResourceQtoS.ReportTimingSummaryDialog_OPTIONS, "Options", 0); // i (C, aF)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (aF)
+// 'q' command handler elapsed time: 9 seconds
+dismissDialog("Report Timing Summary"); // aF (cl)
+// bs (cl):  Report Timing Summary : addNotify
+// Tcl Message: report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1 
+// TclEventType: TIMING_RESULTS_STALE
+// Tcl Message: INFO: [Timing 38-35] Done setting XDC timing constraints. 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// TclEventType: TIMING_RESULTS_STALE
+// TclEventType: TIMING_SUMMARY_UPDATED
+// Tcl Message: report_timing_summary: Time (s): cpu = 00:00:27 ; elapsed = 00:00:15 . Memory (MB): peak = 3320.234 ; gain = 126.359 
+// Elapsed time: 15 seconds
+dismissDialog("Report Timing Summary"); // bs (cl)
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths]", 6); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths, clk_out1_pll_ft245_module to clk_out2_pll_ft245_module]", 11, true); // a (O, cl) - Node
+// Elapsed time: 16 seconds
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths, clk_out1_pll_module to clk_out2_pll_module]", 12, true); // a (O, cl) - Node
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths, clk_out1_pll_ft245_module to clk_out2_pll_ft245_module]", 11, true); // a (O, cl) - Node
+// Elapsed time: 14 seconds
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths, clk_out3_pll_module to clk_out1_pll_module]", 18); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths, clk_out3_pll_module to clk_out1_pll_module]", 18, true); // a (O, cl) - Node
+collapseTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths]", 6); // a (O, cl)
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing]", 4); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing, no_output_delay]", 10, false); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing, constant_clock]", 6, false); // a (O, cl)
+collapseTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Check Timing]", 4); // a (O, cl)
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths]", 5); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths, CLK_FT245]", 7, true); // a (O, cl) - Node
+expandTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths, clk_out1_pll_ft245_module]", 9); // a (O, cl)
+collapseTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths, clk_out1_pll_ft245_module]", 9); // a (O, cl)
+collapseTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Intra-Clock Paths]", 5); // a (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Root, Inter-Clock Paths]", 6, true); // a (O, cl) - Node
+// [GUI Memory]: 275 MB (+4519kb) [22:59:08]
+// [GUI Memory]: 293 MB (+4912kb) [22:59:32]
+// Elapsed time: 58 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design, Edit Timing Constraints]", 17, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_TIMING_CONSTRAINTS_WINDOW
+selectTree(PAResourceTtoZ.XdcCategoryTree_XDC_CATEGORY_TREE, "[All Categories (36), Inputs (8), Set Input Delay (8)]", 12, false); // bh (O, cl)
+// Elapsed time: 39 seconds
+selectTable(PAResourceEtoH.EditIODelayTablePanel_EDIT_IO_DELAY_TABLE, "29 ; CLK_FT245 ; rise ;  ; min ; false ; None ; 0.0 ; [get_ports {RXF_N {DATA[*]}}] ; D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc ;  ; ", 6, "CLK_FT245", 1); // v (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "33 ; set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2 ; ", 36, "set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2", 1, false); // A (O, cl)
+editTable(PAResourceEtoH.EditIODelayTablePanel_EDIT_IO_DELAY_TABLE, "CLK_FT245", 6, "   Clock   ", 1); // v (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "34 ; set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1 ; ", 37, "set_multicycle_path -hold -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 1", 1, false); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "33 ; set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2 ; ", 36, "set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2", 1, false); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "33 ; set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2 ; ", 36, "set_multicycle_path -setup -end -from [get_ports RXF_N] -to [get_ports {DATA[*]}] 2", 1, false, false, false, false, true, false); // A (O, cl) - Popup Trigger
+selectMenuItem(PAResourceTtoZ.XdcViewerTreeTablePanel_REPORT_TIMING_FOR_THIS_CONSTRAINT, "Report Timing for this Constraint"); // ac (ai, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 4 seconds
+dismissDialog("Report Timing"); // au (cl)
+// TclEventType: REPORT_TIMING_UPDATED
+// Tcl Message: report_timing -from [get_ports RXF_N] -to [get_ports {DATA[*]}] -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name set_multicycle_path_33 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// PAPropertyPanels.initPanels (Path 9) elapsed time: 0.2s
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 9 ; 10.631701 ; 3 ; 2 ; 8 ; RXF_N ; DATA[2] ; 6.1116242 ; 4.820482 ; 1.2911428 ; 78.87398 ; 21.126019 ; 33.334 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2 ; ", 2, "2", 3, false); // j (O, cl)
+selectTree(PAResourceItoN.NavigableTimingReportTab_TIMING_REPORT_NAVIGATION_TREE, "[Report Contents, Timing Checks, Hold]", 4, false); // C (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; 1.6474019 ; 3 ; 2 ; 8 ; RXF_N ; DATA[0] ; 1.7380785 ; 1.097793 ; 0.64028543 ; 63.161304 ; 36.838696 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 2, "1.6474019", 1, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; 1.6474019 ; 3 ; 2 ; 8 ; RXF_N ; DATA[0] ; 1.7380785 ; 1.097793 ; 0.64028543 ; 63.161304 ; 36.838696 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 2); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; 1.6474019 ; 3 ; 2 ; 8 ; RXF_N ; DATA[0] ; 1.7380785 ; 1.097793 ; 0.64028543 ; 63.161304 ; 36.838696 ; 0.0 ; CLK_FT245 ; CLK_FT245 ; MultiCycle Path   Setup -end   2    Hold  -end   1 ; ", 2, "1.6474019", 1, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 249 MB. Current time: 7/5/18 5:45:09 PM GMT+03:00
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "Timing Exception ; MultiCycle Path   Setup -end   2    Hold  -end   1", 12, "MultiCycle Path   Setup -end   2    Hold  -end   1", 1); // C (p, cl)
+// Elapsed time: 27 seconds
+selectTab((HResource) null, (HResource) null, "Messages", 1); // aF (Q, cl)
+// Elapsed time: 122 seconds
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 3); // ah (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 253 MB. Current time: 7/5/18 5:48:00 PM GMT+03:00
+// Elapsed time: 20 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Timing Constraints", 2); // k (j, cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 66 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 14, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_SYNTHESIS
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bs (cl):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// Tcl Message: launch_runs synth_1 -jobs 4 
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Thu Jul  5 17:49:08 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log 
+dismissDialog("Starting Design Runs"); // bs (cl)
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+closeView(PAResourceOtoP.PAViews_TIMING_CONSTRAINTS, "Timing Constraints"); // a
+// Device view-level: 0,0
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 235 MB. Current time: 7/5/18 5:49:13 PM GMT+03:00
+closeView(PAResourceOtoP.PAViews_DEVICE, "Device"); // Y
+// Elapsed time: 32 seconds
+selectButton(PAResourceQtoS.SyntheticaStateMonitor_CANCEL, "Cancel"); // h (N, cl)
+// bs (cl):  Resetting Runs : addNotify
+selectButton("PAResourceQtoS.StateMonitor_OK_TO_CANCEL_YOUR_RUNNING_SYNTHESIS_Cancel Process", "Cancel Process"); // JButton (A, G)
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// Tcl Message: reset_run synth_1 
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+dismissDialog("Resetting Runs"); // bs (cl)
+selectTab((HResource) null, (HResource) null, "Sources", 0); // aF (Q, cl)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v), ft245 : ft245_buffer_8_module (ft245_buffer_8_module.v)]", 4); // B (D, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v), ft245 : ft245_buffer_8_module (ft245_buffer_8_module.v), pll : pll_ft245_module (pll_ft245_module.xci)]", 5, false); // B (D, cl)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, main (main.v), ft245 : ft245_buffer_8_module (ft245_buffer_8_module.v), pll : pll_ft245_module (pll_ft245_module.xci)]", 5, false, false, false, false, false, true); // B (D, cl) - Double Click
+// Run Command: PAResourceCommand.PACommandNames_RECUSTOMIZE_CORE
+// TclEventType: LOAD_FEATURE
+// N (cl):  Re-customize IP : addNotify
+// r (cl): Re-customize IP: addNotify
+dismissDialog("Re-customize IP"); // N (cl)
+// Elapsed time: 26 seconds
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Port Renaming", 2); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "PLLE2 Settings", 3); // cY (C, r)
+// Elapsed time: 31 seconds
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Clocking Options", 0); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Output Clocks", 1); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Port Renaming", 2); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "PLLE2 Settings", 3); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Summary", 4); // cY (C, r)
+selectTab(PAResourceTtoZ.XPG_TabbedPane_TABBED_PANE, (HResource) null, "Clocking Options", 0); // cY (C, r)
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (r)
+dismissDialog("Re-customize IP"); // r (cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 14, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_SYNTHESIS
+// bs (cl):  Resetting Runs : addNotify
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bs (cl):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs synth_1 -jobs 4 
+// Tcl Message: [Thu Jul  5 17:51:47 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log 
+dismissDialog("Starting Design Runs"); // bs (cl)
+// Elapsed time: 98 seconds
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1]", 0); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1]", 1); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, impl_1]", 1); // ah (O, cl)
+// Elapsed time: 302 seconds
+selectTab((HResource) null, (HResource) null, "Log", 2); // aF (Q, cl)
+selectTab((HResource) null, (HResource) null, "Reports", 3); // aF (Q, cl)
+selectTab((HResource) null, (HResource) null, "Design Runs", 4); // aF (Q, cl)
+selectTab((HResource) null, (HResource) null, "Timing", 5); // aF (Q, cl)
+// TclEventType: TIMING_RESULTS_UNLOAD
+closeFrame(PAResourceOtoP.PAViews_TIMING, "Timing - Report Timing - set_multicycle_path_33"); // ax (aF, cl)
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // aF (Q, cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// ah (cl): Synthesis Completed: addNotify
+// Elapsed time: 118 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Synthesis Completed"); // ah (cl)
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "8 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// Elapsed time: 10 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Vivado 12-2489] -period contains time 16.666667 which will be rounded to 16.667 to ensure it is an integer multiple of 1 picosecond [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:166]. ]", 3, false); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4, true); // ah (O, cl) - Node
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 44 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 5, false); // ah (O, cl)
+// Elapsed time: 29 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Open Synthesized Design, Edit Timing Constraints]", 17, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_TIMING_CONSTRAINTS_WINDOW
+// Elapsed time: 11 seconds
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "1 ; create_clock -period 16.667 [get_ports CLK_FT245] ; ft245/pll/inst", 2, "create_clock -period 16.667 [get_ports CLK_FT245]", 1, false); // A (O, cl)
+// [GUI Memory]: 309 MB (+583kb) [23:18:32]
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3, "set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167", 1, false); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3, "set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167", 1, false); // A (O, cl)
+expandTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3, "set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167", 1, false, false, false, false, false, true); // A (O, cl) - Double Click
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3, "set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167", 1, false); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "2 ; set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167 ; ft245/pll/inst", 3, "set_input_jitter [get_clocks -of_objects [get_ports CLK_FT245]] 0.167", 1, false, false, false, false, false, true); // A (O, cl) - Double Click
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "3 ; create_clock -period 20.000 [get_ports CLK] ; pll/inst", 5, "create_clock -period 20.000 [get_ports CLK]", 1, false); // A (O, cl)
+expandTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "3 ; create_clock -period 20.000 [get_ports CLK] ; pll/inst", 5); // A (O, cl)
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "3 ; create_clock -period 20.000 [get_ports CLK] ; pll/inst", 5, "create_clock -period 20.000 [get_ports CLK]", 1, false, false, false, false, false, true); // A (O, cl) - Double Click
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "3 ; create_clock -period 20.000 [get_ports CLK] ; pll/inst", 5, "create_clock -period 20.000 [get_ports CLK]", 1, false); // A (O, cl)
+// Elapsed time: 27 seconds
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "4 ; set_input_jitter [get_clocks -of_objects [get_ports CLK]] 0.200 ; pll/inst", 6, "set_input_jitter [get_clocks -of_objects [get_ports CLK]] 0.200", 1, false); // A (O, cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 162 seconds
+selectTreeTable(PAResourceTtoZ.XdcViewerTreeTablePanel_XDC_VIEWER_TREE_TABLE, "5 ; create_clock -period 20.000 -name CLK [get_ports CLK] ; ", 7, "create_clock -period 20.000 -name CLK [get_ports CLK]", 1, false); // A (O, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 14, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_SYNTHESIS
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bs (cl):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs synth_1 -jobs 4 
+// Tcl Message: [Thu Jul  5 18:06:21 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log 
+dismissDialog("Starting Design Runs"); // bs (cl)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // k (j, cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// ah (cl): Synthesis Completed: addNotify
+// Elapsed time: 531 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Synthesis Completed"); // ah (cl)
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "5 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 3, false); // ah (O, cl)
+// Elapsed time: 12 seconds
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 4); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 4); // ah (O, cl)
+// Elapsed time: 42 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Designutils 20-1567] Use of 'set_multicycle_path' with '-hold' is not supported by synthesis. The constraint will not be passed to synthesis. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:186]. ]", 3, false); // ah (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 215 MB. Current time: 7/5/18 6:19:17 PM GMT+03:00
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 364 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 43, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// x (cl): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Synthesis is Out-of-date"); // x (cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// bs (cl):  Generate Bitstream : addNotify
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// Tcl Message: [Thu Jul  5 18:22:37 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log [Thu Jul  5 18:22:37 2018] Launched impl_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bs (cl)
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 646 seconds
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "7 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "7 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+// Elapsed time: 14 seconds
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/new/main.v:36]. ]", 1, false); // ah (O, cl)
+messagesViewCrossProbe(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "src;-;D:\Xilinx\Projects_Xilinx\detect_lfst_artix_final\detect_lfst_kintex.srcs\sources_1\new\main.v;-;;-;16;-;line;-;36;-;;-;16;-;"); // ah (O, cl)
+// Launch External Editor: 'd:/notepad++/notepad++.exe "D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/sources_1/new/main.v" -n36'
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 3); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 3); // ah (O, cl)
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 5, true); // ah (O, cl) - Node
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Synth 8-3917] design main has port SIWU_N driven by constant 1. ]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis]", 0); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1]", 1); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, open_run synth_1 -name synth_1. ]", 2); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, open_run synth_1 -name synth_1. , [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]. ]", 4); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, reset_run synth_1. ]", 6); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, launch_runs impl_1 -to_step write_bitstream -jobs 4. ]", 8); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, launch_runs impl_1 -to_step write_bitstream -jobs 4. ]", 8); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1, reset_run synth_1. ]", 6); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, synth_1]", 1); // ah (O, cl)
+// Elapsed time: 11 seconds
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design, DRC]", 5); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Opt Design]", 4); // ah (O, cl)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization]", 3); // ah (O, cl)
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Design Initialization]", 3); // ah (O, cl)
+// Elapsed time: 306 seconds
+collapseTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation]", 2); // ah (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 212 MB. Current time: 7/5/18 6:49:17 PM GMT+03:00
+// TclEventType: RUN_COMPLETED
+// ah (cl): Bitstream Generation Completed: addNotify
+// Elapsed time: 588 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Bitstream Generation Completed"); // ah (cl)
+// Elapsed time: 11 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+dismissDialog("Report Timing"); // au (cl)
+// TclEventType: REPORT_TIMING_UPDATED
+// Tcl Message: report_timing -from [get_ports RXF_N] -to [get_ports {DATA[*]}] -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_1 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// TclEventType: TIMING_RESULTS_UNLOAD
+closeFrame(PAResourceOtoP.PAViews_TIMING, "Timing - Report Timing - timing_1"); // ax (aF, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+setText(PAResourceTtoZ.ToTargetSpecifierPanel_SPECIFY_END_POINTS, (String) null); // X (K, au)
+setText(PAResourceTtoZ.ToTargetSpecifierPanel_SPECIFY_END_POINTS, (String) null); // X (K, au)
+setText(PAResourceEtoH.FromTargetSpecifierPanel_SPECIFY_START_POINTS, (String) null); // X (K, au)
+setText(PAResourceEtoH.FromTargetSpecifierPanel_SPECIFY_START_POINTS, (String) null); // X (K, au)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 7 seconds
+dismissDialog("Report Timing"); // au (cl)
+// bs (cl):  Report Timing : addNotify
+// Tcl Message: report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_1 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// TclEventType: REPORT_TIMING_UPDATED
+dismissDialog("Report Timing"); // bs (cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false); // j (O, cl)
+// Elapsed time: 41 seconds
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 34 ; -0.053964972 ; 0 ; 1 ; 3 ; ft245/read_buf_reg[7]/C ; ft245/ram/ram_reg/ADDRBWRADDR[10] ; 0.4611427 ; 0.141 ; 0.32014272 ; 30.576218 ; 69.42378 ; 0.0 ; clk_out1_pll_ft245_module ; clk_out2_pll_ft245_module ;  ; 0.16484964", 39, "ft245/read_buf_reg[7]/C", 5, false); // j (O, cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 106 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 43, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// x (cl): Synthesis is Out-of-date: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// TclEventType: RUN_MODIFY
+dismissDialog("Synthesis is Out-of-date"); // x (cl)
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+// Tcl Message: reset_run synth_1 
+// f (cl): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// bs (cl):  Generate Bitstream : addNotify
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// Tcl Message: [Thu Jul  5 18:52:59 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log [Thu Jul  5 18:52:59 2018] Launched impl_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bs (cl)
+// Elapsed time: 37 seconds
+selectButton(PAResourceQtoS.SyntheticaStateMonitor_CANCEL, "Cancel"); // h (N, cl)
+// bs (cl):  Resetting Runs : addNotify
+selectButton("PAResourceQtoS.StateMonitor_OK_TO_CANCEL_YOUR_RUNNING_SYNTHESIS_Cancel Process", "Cancel Process"); // JButton (A, G)
+// TclEventType: RUN_MODIFY
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_RESET
+// Tcl Message: reset_run synth_1 
+// TclEventType: RUN_RESET
+// TclEventType: RUN_MODIFY
+dismissDialog("Resetting Runs"); // bs (cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: update_compile_order -fileset sources_1 
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// Elapsed time: 14 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 43, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// x (cl): No Implementation Results Available: addNotify
+selectButton(RDIResource.BaseDialog_YES, "Yes"); // a (x)
+// bs (cl):  Resetting Runs : addNotify
+// f (cl): Launch Runs: addNotify
+dismissDialog("No Implementation Results Available"); // x (cl)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+dismissDialog("Launch Runs"); // f (cl)
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// bs (cl):  Generate Bitstream : addNotify
+// TclEventType: FILESET_TARGET_UCF_CHANGE
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_LAUNCH
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 4 
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Thu Jul  5 18:53:58 2018] Launched synth_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/synth_1/runme.log [Thu Jul  5 18:53:59 2018] Launched impl_1... Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bs (cl)
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DESIGN_STALE
+// TclEventType: RUN_COMPLETED
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking too long to process. Increasing delay to 2000 ms.
+// Elapsed time: 554 seconds
+selectButton(PAResourceQtoS.RunGadget_SHOW_WARNING_AND_ERROR_MESSAGES_IN_MESSAGES, "3 warnings"); // h (N, cl)
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// ah (cl): Bitstream Generation Completed: addNotify
+// Elapsed time: 903 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
+// Run Command: PAResourceCommand.PACommandNames_REPORTS_WINDOW
+dismissDialog("Bitstream Generation Completed"); // ah (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORT, "Report"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORT, "Report"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+// Elapsed time: 10 seconds
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+dismissDialog("Report Timing"); // au (cl)
+// bs (cl):  Report Timing : addNotify
+// Tcl Message: report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_2 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// TclEventType: REPORT_TIMING_UPDATED
+dismissDialog("Report Timing"); // bs (cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false); // j (O, cl)
+expandTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// Elapsed time: 15 seconds
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false); // j (O, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 229 MB. Current time: 7/5/18 7:19:17 PM GMT+03:00
+// Elapsed time: 13 seconds
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false); // j (O, cl)
+selectTreeTable(PAResourceTtoZ.TimingItemTreeTablePanel_TIMING_ITEM_TREE_TABLE, "Path 1 ; -1.4504354 ; 1 ; 1 ; 1 ; ethernet/TXD_reg[0]/C ; ENET_TX_DATA[0] ; 1.7311488 ; 1.4110061 ; 0.32014272 ; 81.50692 ; 18.493078 ; 0.0 ; clk_out2_pll_module ; CLK ;  ; 0.8706719", 2, "ethernet/TXD_reg[0]/C", 5, false, false, false, false, false, true); // j (O, cl) - Double Click
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 237 MB. Current time: 7/5/18 7:19:19 PM GMT+03:00
+// Elapsed time: 38 seconds
+selectTable(PAResourceOtoP.PathReportTableView_DESCRIPTION, "output delay ; 2.000 ; 2.311 ;  ; ", 3, "output delay", 0); // C (p, cl)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 258 MB. Current time: 7/5/18 7:19:57 PM GMT+03:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 259 MB. Current time: 7/5/18 7:20:36 PM GMT+03:00
+// Elapsed time: 58 seconds
+closeView(PAResourceOtoP.PAViews_PATH_TABLE, "Path Table"); // j
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking too long to process. Increasing delay to 3000 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking too long to process. Increasing delay to 3000 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,500 MB. GUI used memory: 230 MB. Current time: 7/6/18 10:18:21 AM GMT+03:00
+// Elapsed time: 53860 seconds
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0); // B (D, cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design]", 30, true); // u (O, cl) - Node
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// Elapsed time: 14 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis]", 13, true); // u (O, cl) - Node
+// Run Command: PAResourceCommand.PACommandNames_SHOW_NETLIST_DESIGN
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation]", 28, true); // u (O, cl) - Node
+// Run Command: PAResourceCommand.PACommandNames_SHOW_IMPLEMENTED_DESIGN
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// TclEventType: CURR_DESIGN_SET
+dismissDialog("Report Timing"); // au (cl)
+// Tcl Message: current_design impl_1 
+// TclEventType: REPORT_TIMING_UPDATED
+// bs (cl):  Report Timing : addNotify
+// Tcl Message: report_timing -from [get_ports RXF_N] -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_4 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -from_pins  -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+dismissDialog("Report Timing"); // bs (cl)
+// Elapsed time: 10 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+setText(PAResourceEtoH.FromTargetSpecifierPanel_SPECIFY_START_POINTS, (String) null); // X (K, au)
+setText(PAResourceEtoH.FromTargetSpecifierPanel_SPECIFY_START_POINTS, (String) null); // X (K, au)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 5 seconds
+dismissDialog("Report Timing"); // au (cl)
+// bs (cl):  Report Timing : addNotify
+// Tcl Message: report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_5 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// TclEventType: REPORT_TIMING_UPDATED
+dismissDialog("Report Timing"); // bs (cl)
+// Elapsed time: 21 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // Z (cl)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // Z (cl)
+selectMenuItem(PAResourceCommand.PACommandNames_REPORT_TIMING, "Report Timing..."); // ac (cl)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // U (q, cl)
+// Run Command: PAResourceCommand.PACommandNames_REPORT_TIMING
+// au (cl): Report Timing: addNotify
+// Elapsed time: 36 seconds
+selectButton(PAResourceTtoZ.ToTargetSpecifierPanel_SPECIFY_END_POINTS, (String) null); // q (K, au)
+// p (cl): Specify End Points: addNotify
+selectComboBox(PAResourceEtoH.GetObjectsDialog_FIND, "I/O Ports", 3); // e (C, p)
+selectButton(PAResourceEtoH.GetObjectsDialog_FIND, "Find"); // a (i, p)
+// bs (p):  Find Names : addNotify
+dismissDialog("Find Names"); // bs (p)
+selectList(RDIResource.HDualList_FIND_RESULTS, "DATA[0]", 3); // f (c, p)
+selectList(RDIResource.HDualList_FIND_RESULTS, "DATA[0]", 3, false, false, false, false, true); // f (c, p) - Double Click
+// Elapsed time: 26 seconds
+setText(RDIResource.CommandLinePanel_COMMAND, "get_ports {DATA[*]}"); // X (t, p)
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (p)
+dismissDialog("Specify End Points"); // p (cl)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (au)
+// 'p' command handler elapsed time: 72 seconds
+dismissDialog("Report Timing"); // au (cl)
+// Tcl Message: report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_6 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group. 
+// bs (cl):  Report Timing : addNotify
+// TclEventType: REPORT_TIMING_UPDATED
+dismissDialog("Report Timing"); // bs (cl)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 43, false); // u (O, cl)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// f (cl): Launch Runs: addNotify
+selectButton("PAResourceQtoS.RunBitgen_BITSTREAM_GENERATION_HAS_ALREADY_COMPLETED_OK", "OK"); // JButton (A, G)
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (f)
+// 'ct' command handler elapsed time: 3 seconds
+dismissDialog("Launch Runs"); // f (cl)
+// Elapsed time: 22 seconds
+closeMainWindow("detect_lfst_kintex - [D:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/detect_lfst_kintex.xpr] - Vivado 2017.3.1"); // cl
+// Tcl Command: 'exit'
+// TclEventType: STOP_GUI
+// CommandFailedException: ERROR: [Common 17-69] Command failed:  
+/*
+#--------------------------------------------------------------------------
+# Xilinx Vivado v2017.3.1 (64-bit)
+# SW Build: 2035080 on Fri Oct 20 14:20:01 MDT 2017
+# IP Build: 2034413 on Fri Oct 20 15:56:25 MDT 2017
+# Current time: Fri Jul 06 10:21:37 GMT+03:00 2018
+# Process ID: 16972
+# OS: Windows 7
+# User: admin
+#
+# This file is an indication that an internal application error occurred.
+# This information is useful for debugging. Please open a case with Xilinx.
+# Technical Support with this file and a testcase attached.
+#--------------------------------------------------------------------------
+ui.frmwork.CommandFailedException:   (See d:/Xilinx/Projects_Xilinx/detect_lfst_artix_final/vivado_pid16972.debug)
+*/

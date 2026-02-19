@@ -1,0 +1,2 @@
+add_fp_fft_module.vhd,vhdl,xil_defaultlib,../../../../detect_lfst_kintex.srcs/sources_1/new/fft/math/add_fp_fft_module/sim/add_fp_fft_module.vhd,
+glbl.v,Verilog,xil_defaultlib,glbl.v

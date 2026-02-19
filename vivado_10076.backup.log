@@ -1,0 +1,542 @@
+#-----------------------------------------------------------
+# Vivado v2017.3.1 (64-bit)
+# SW Build 2035080 on Fri Oct 20 14:20:01 MDT 2017
+# IP Build 2034413 on Fri Oct 20 15:56:25 MDT 2017
+# Start of session at: Wed Jul  4 11:51:12 2018
+# Process ID: 10076
+# Current directory: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15316 D:\Xilinx\Projects_Xilinx\detect_lfst_kintex_final\detect_lfst_kintex.xpr
+# Log file: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/vivado.log
+# Journal file: d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final\vivado.jou
+#-----------------------------------------------------------
+Sourcing tcl script 'C:/Users/admin/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+40 Beta devices matching pattern found, 0 enabled.
+start_gui
+open_project D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.xpr
+INFO: [Project 1-313] Project file moved from 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2017.3/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:06 . Memory (MB): peak = 897.258 ; gain = 67.992
+update_compile_order -fileset sources_1
+set_property part xc7a200tfbg484-2 [current_project]
+WARNING: [IP_Flow 19-2162] IP 'adder_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'adder_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'multiplication_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'multiplication_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'sub_fp_fft_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'sub_fp_fft_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'add_fp_fft_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'add_fp_fft_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'mult_fp_fft_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'mult_fp_fft_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'subtract_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'subtract_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'convert_fir_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'convert_fir_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'altddio_out_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'altddio_out_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'xadc_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'xadc_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'crc32_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'crc32_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'header_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'header_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'CRC_16_CCITT_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'CRC_16_CCITT_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'altddio_out_ethernet_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'altddio_out_ethernet_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'altddio_out_clk_ethernet_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'altddio_out_clk_ethernet_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'pll_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'pll_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'pll_ft245_module' is locked:
+* Current project part 'xc7a200tfbg484-2' and the part 'xc7k325tffg900-2' used to customize the IP 'pll_ft245_module' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+upgrade_ip -vlnv xilinx.com:ip:clk_wiz:5.4 [get_ips  pll_module] -log ip_upgrade.log
+Upgrading 'pll_module'
+INFO: [IP_Flow 19-3420] Updated pll_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'pll_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips pll_module] -no_script -sync -force -quiet
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'pll_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+upgrade_ip -vlnv xilinx.com:ip:xadc_wiz:3.3 [get_ips  xadc_module] -log ip_upgrade.log
+Upgrading 'xadc_module'
+INFO: [Device 21-403] Loading part xc7a200tfbg484-2
+INFO: [IP_Flow 19-3420] Updated xadc_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xadc_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips xadc_module] -no_script -sync -force -quiet
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xadc_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+upgrade_ip -vlnv xilinx.com:ip:selectio_wiz:5.1 [get_ips  altddio_out_module] -log ip_upgrade.log
+Upgrading 'altddio_out_module'
+INFO: [IP_Flow 19-3420] Updated altddio_out_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'altddio_out_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips altddio_out_module] -no_script -sync -force -quiet
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_module/altddio_out_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'altddio_out_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'altddio_out_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'altddio_out_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_module/altddio_out_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_module/altddio_out_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+upgrade_ip -vlnv xilinx.com:ip:clk_wiz:5.4 [get_ips  pll_ft245_module] -log ip_upgrade.log
+Upgrading 'pll_ft245_module'
+INFO: [IP_Flow 19-3420] Updated pll_ft245_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'pll_ft245_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips pll_ft245_module] -no_script -sync -force -quiet
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'pll_ft245_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'pll_ft245_module'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'pll_ft245_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'pll_ft245_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_ft245_module/pll_ft245_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+upgrade_ip -vlnv xilinx.com:ip:blk_mem_gen:8.4 [get_ips  CRC_16_CCITT_module] -log ip_upgrade.log
+Upgrading 'CRC_16_CCITT_module'
+INFO: [IP_Flow 19-3420] Updated CRC_16_CCITT_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'CRC_16_CCITT_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+export_ip_user_files -of_objects [get_ips CRC_16_CCITT_module] -no_script -sync -force -quiet
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/CRC_16_CCITT_module/CRC_16_CCITT_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'CRC_16_CCITT_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'CRC_16_CCITT_module'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'CRC_16_CCITT_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'CRC_16_CCITT_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/CRC_16_CCITT_module/CRC_16_CCITT_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/CRC_16_CCITT_module/CRC_16_CCITT_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+upgrade_ip [get_ips  {add_fp_fft_module adder_module altddio_out_clk_ethernet_module altddio_out_ethernet_module convert_fir_module crc32_module header_module mult_fp_fft_module multiplication_module sub_fp_fft_module subtract_module}] -log ip_upgrade.log
+Upgrading 'add_fp_fft_module'
+INFO: [IP_Flow 19-3420] Updated add_fp_fft_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'add_fp_fft_module'...
+Upgrading 'adder_module'
+INFO: [IP_Flow 19-3420] Updated adder_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'adder_module'...
+Upgrading 'altddio_out_clk_ethernet_module'
+INFO: [IP_Flow 19-3420] Updated altddio_out_clk_ethernet_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'altddio_out_clk_ethernet_module'...
+Upgrading 'altddio_out_ethernet_module'
+INFO: [IP_Flow 19-3420] Updated altddio_out_ethernet_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'altddio_out_ethernet_module'...
+Upgrading 'convert_fir_module'
+INFO: [IP_Flow 19-3420] Updated convert_fir_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'convert_fir_module'...
+Upgrading 'crc32_module'
+INFO: [IP_Flow 19-3420] Updated crc32_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'crc32_module'...
+Upgrading 'header_module'
+INFO: [IP_Flow 19-3420] Updated header_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'header_module'...
+Upgrading 'mult_fp_fft_module'
+INFO: [IP_Flow 19-3420] Updated mult_fp_fft_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'mult_fp_fft_module'...
+Upgrading 'multiplication_module'
+INFO: [IP_Flow 19-3420] Updated multiplication_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'multiplication_module'...
+Upgrading 'sub_fp_fft_module'
+INFO: [IP_Flow 19-3420] Updated sub_fp_fft_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'sub_fp_fft_module'...
+Upgrading 'subtract_module'
+INFO: [IP_Flow 19-3420] Updated subtract_module to use current project options
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'subtract_module'...
+INFO: [Coretcl 2-1525] Wrote upgrade log to 'D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/ip_upgrade.log'.
+upgrade_ip: Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1334.723 ; gain = 17.746
+export_ip_user_files -of_objects [get_ips {add_fp_fft_module adder_module altddio_out_clk_ethernet_module altddio_out_ethernet_module convert_fir_module crc32_module header_module mult_fp_fft_module multiplication_module sub_fp_fft_module subtract_module}] -no_script -sync -force -quiet
+generate_target all [get_files  {D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/add_fp_fft_module/add_fp_fft_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/adder_module/adder_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_clk_ethernet_module/altddio_out_clk_ethernet_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/convert_fir_module/convert_fir_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/crc32_module/crc32_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/header_module/header_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/mult_fp_fft_module/mult_fp_fft_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/multiplication_module/multiplication_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/sub_fp_fft_module/sub_fp_fft_module.xci D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/subtract_module/subtract_module.xci}]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'add_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'add_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'add_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'add_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'add_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'adder_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'adder_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'adder_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'adder_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'adder_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'altddio_out_clk_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'altddio_out_clk_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'altddio_out_clk_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'altddio_out_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'altddio_out_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'altddio_out_ethernet_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'convert_fir_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'convert_fir_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'convert_fir_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'convert_fir_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'convert_fir_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'crc32_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'crc32_module'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'crc32_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'crc32_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'header_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'header_module'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'header_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'header_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'mult_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'mult_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'mult_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'mult_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'mult_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'multiplication_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'multiplication_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'multiplication_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'multiplication_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'multiplication_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'sub_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'sub_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'sub_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'sub_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'sub_fp_fft_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'subtract_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'subtract_module'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'subtract_module'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'subtract_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'subtract_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/add_fp_fft_module/add_fp_fft_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/adder_module/adder_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_clk_ethernet_module/altddio_out_clk_ethernet_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/convert_fir_module/convert_fir_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/crc32_module/crc32_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/header_module/header_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/mult_fp_fft_module/mult_fp_fft_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/multiplication_module/multiplication_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/sub_fp_fft_module/sub_fp_fft_module.xci] -no_script -sync -force -quiet
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/subtract_module/subtract_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/add_fp_fft_module/add_fp_fft_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/adder_module/adder_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_clk_ethernet_module/altddio_out_clk_ethernet_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/convert_fir_module/convert_fir_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/crc32_module/crc32_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/header_module/header_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/mult_fp_fft_module/mult_fp_fft_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/multiplication_module/multiplication_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/fft/math/sub_fp_fft_module/sub_fp_fft_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/subtract_module/subtract_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+WARNING: [filemgmt 20-965] The target 'cmodel' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_clk_ethernet_module/altddio_out_clk_ethernet_module.xci
+WARNING: [filemgmt 20-965] The target 'testbench' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_clk_ethernet_module/altddio_out_clk_ethernet_module.xci
+WARNING: [filemgmt 20-965] The target 'cmodel' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci
+WARNING: [filemgmt 20-965] The target 'testbench' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci
+WARNING: [filemgmt 20-965] The target 'cmodel' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/crc32_module/crc32_module.xci
+WARNING: [filemgmt 20-965] The target 'testbench' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/crc32_module/crc32_module.xci
+WARNING: [filemgmt 20-965] The target 'cmodel' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/header_module/header_module.xci
+WARNING: [filemgmt 20-965] The target 'testbench' is not supported by the file: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/header_module/header_module.xci
+add_files -norecurse -scan_for_includes D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ethernet_100_module.v
+update_compile_order -fileset sources_1
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 101.250 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 101.250 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 101.250 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+set_property -dict [list CONFIG.PRIM_IN_FREQ {50} CONFIG.CLKOUT5_USED {false} CONFIG.CLKOUT4_REQUESTED_OUT_FREQ {12.5} CONFIG.CLKIN1_JITTER_PS {200.0} CONFIG.CLKOUT6_USED {false} CONFIG.CLKOUT7_USED {false} CONFIG.MMCM_DIVCLK_DIVIDE {1} CONFIG.MMCM_CLKFBOUT_MULT_F {20.000} CONFIG.MMCM_CLKIN1_PERIOD {20.000} CONFIG.MMCM_CLKOUT3_DIVIDE {80} CONFIG.MMCM_CLKOUT4_DIVIDE {1} CONFIG.MMCM_CLKOUT5_DIVIDE {1} CONFIG.MMCM_CLKOUT6_DIVIDE {1} CONFIG.NUM_OUT_CLKS {4} CONFIG.CLKOUT1_JITTER {162.035} CONFIG.CLKOUT1_PHASE_ERROR {164.985} CONFIG.CLKOUT2_JITTER {192.113} CONFIG.CLKOUT2_PHASE_ERROR {164.985} CONFIG.CLKOUT3_JITTER {280.027} CONFIG.CLKOUT3_PHASE_ERROR {164.985} CONFIG.CLKOUT4_JITTER {273.718} CONFIG.CLKOUT4_PHASE_ERROR {164.985} CONFIG.CLKOUT5_JITTER {154.207} CONFIG.CLKOUT5_PHASE_ERROR {164.985} CONFIG.CLKOUT6_JITTER {285.743} CONFIG.CLKOUT6_PHASE_ERROR {164.985} CONFIG.CLKOUT7_JITTER {273.718} CONFIG.CLKOUT7_PHASE_ERROR {164.985}] [get_ips pll_module]
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'pll_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+set_property -dict [list CONFIG.PRIMITIVE {PLL} CONFIG.CLKOUT1_DRIVES {BUFG} CONFIG.CLKOUT2_DRIVES {BUFG} CONFIG.CLKOUT3_DRIVES {BUFG} CONFIG.CLKOUT4_DRIVES {BUFG} CONFIG.CLKOUT5_DRIVES {BUFG} CONFIG.CLKOUT6_DRIVES {BUFG} CONFIG.CLKOUT7_DRIVES {BUFG} CONFIG.USE_RESET {true} CONFIG.MMCM_DIVCLK_DIVIDE {1} CONFIG.MMCM_CLKFBOUT_MULT_F {18} CONFIG.MMCM_CLKIN2_PERIOD {10.000} CONFIG.MMCM_COMPENSATION {ZHOLD} CONFIG.MMCM_CLKOUT0_DIVIDE_F {9} CONFIG.MMCM_CLKOUT1_DIVIDE {18} CONFIG.MMCM_CLKOUT2_DIVIDE {81} CONFIG.MMCM_CLKOUT3_DIVIDE {72} CONFIG.CLKOUT1_JITTER {175.200} CONFIG.CLKOUT1_PHASE_ERROR {161.614} CONFIG.CLKOUT2_JITTER {210.144} CONFIG.CLKOUT2_PHASE_ERROR {161.614} CONFIG.CLKOUT3_JITTER {290.790} CONFIG.CLKOUT3_PHASE_ERROR {161.614} CONFIG.CLKOUT4_JITTER {284.213} CONFIG.CLKOUT4_PHASE_ERROR {161.614}] [get_ips pll_module]
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'pll_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ethernet_1000_module.v] -no_script -reset -force -quiet
+remove_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ethernet_1000_module.v
+file delete -force D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ethernet_1000_module.v
+export_ip_user_files -of_objects  [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci] -no_script -reset -force -quiet
+remove_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module/altddio_out_ethernet_module.xci
+file delete -force D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/altddio_out_ethernet_module
+export_ip_user_files -of_objects  [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ram_rd_en_module.v] -no_script -reset -force -quiet
+remove_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ram_rd_en_module.v
+file delete -force D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/new/ram_rd_en_module.v
+set_property -dict [list CONFIG.USER_TEMP_ALARM {false}] [get_ips xadc_module]
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Miscellaneous' target for IP 'xadc_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'xadc_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/xadc_module/xadc_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Wed Jul  4 16:52:08 2018] Launched synth_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1/runme.log
+[Wed Jul  4 16:52:08 2018] Launched impl_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/impl_1/runme.log
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+set_property -dict [list CONFIG.USE_RESET {false}] [get_ips pll_module]
+generate_target all [get_files  D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'pll_module'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'pll_module'...
+export_ip_user_files -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -no_script -sync -force -quiet
+export_simulation -of_objects [get_files D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xci] -directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/sim_scripts -ip_user_files_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files -ipstatic_source_dir D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/modelsim} {questa=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/questa} {riviera=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/riviera} {activehdl=D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Wed Jul  4 17:06:28 2018] Launched synth_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1/runme.log
+[Wed Jul  4 17:06:28 2018] Launched impl_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/impl_1/runme.log
+reset_run impl_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Wed Jul  4 17:22:25 2018] Launched synth_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1/runme.log
+[Wed Jul  4 17:22:25 2018] Launched impl_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 4144 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2017.3.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main_board.xdc]
+Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main_board.xdc]
+Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main_early.xdc]
+INFO: [Timing 38-35] Done setting XDC timing constraints. [D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/sources_1/ip/pll_module/pll_module.xdc:57]
+get_clocks: Time (s): cpu = 00:00:18 ; elapsed = 00:00:16 . Memory (MB): peak = 2404.543 ; gain = 619.543
+Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main_early.xdc]
+Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main.xdc]
+WARNING: [Constraints 18-619] A clock with name 'CLK' already exists, overwriting the previous clock with the same name. [D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.srcs/constrs_1/new/main.xdc:134]
+Finished Parsing XDC File [d:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/.Xil/Vivado-10076-Alex-PC/dcp1/main.xdc]
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2487.773 ; gain = 83.230
+Restored from archive | CPU: 7.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2487.773 ; gain = 83.230
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 51 instances were transformed.
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 51 instances
+
+open_run: Time (s): cpu = 00:00:47 ; elapsed = 00:00:43 . Memory (MB): peak = 2585.109 ; gain = 1054.379
+open_report: Time (s): cpu = 00:00:18 ; elapsed = 00:00:06 . Memory (MB): peak = 2723.555 ; gain = 101.395
+report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group.
+report_timing: Time (s): cpu = 00:00:24 ; elapsed = 00:00:12 . Memory (MB): peak = 2863.438 ; gain = 13.313
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_2
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Wed Jul  4 17:57:16 2018] Launched synth_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/synth_1/runme.log
+[Wed Jul  4 17:57:16 2018] Launched impl_1...
+Run output will be captured here: D:/Xilinx/Projects_Xilinx/detect_lfst_kintex_final/detect_lfst_kintex.runs/impl_1/runme.log
+report_timing -delay_type min_max -max_paths 10 -sort_by group -input_pins -routable_nets -name timing_3
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min_max -sort_by group.
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_4
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+WARNING: [Vivado 12-584] No ports matched '*RXF_N*'.
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+the value of str is 0.000 
+
+report_clock_networks -name {network_1}
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Jul  4 18:43:48 2018...

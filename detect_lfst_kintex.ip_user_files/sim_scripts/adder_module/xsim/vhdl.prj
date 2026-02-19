@@ -1,0 +1,4 @@
+vhdl xil_defaultlib  \
+"../../../../detect_lfst_kintex.srcs/sources_1/ip/adder_module/sim/adder_module.vhd" \
+
+nosort

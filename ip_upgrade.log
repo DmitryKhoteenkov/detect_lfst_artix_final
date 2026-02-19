@@ -1,0 +1,688 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:31 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'subtract_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of subtract_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:29 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'sub_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of sub_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:27 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'multiplication_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of multiplication_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:24 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'mult_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of mult_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:22 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'header_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of header_module (xilinx.com:ip:blk_mem_gen:8.4) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:21 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'crc32_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of crc32_module (xilinx.com:ip:blk_mem_gen:8.4) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:20 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'convert_fir_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of convert_fir_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:18 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'altddio_out_ethernet_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of altddio_out_ethernet_module (xilinx.com:ip:selectio_wiz:5.1 (Rev. 9)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:17 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'altddio_out_clk_ethernet_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of altddio_out_clk_ethernet_module (xilinx.com:ip:selectio_wiz:5.1 (Rev. 9)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:17 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'adder_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of adder_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:56:15 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'add_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of add_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:55:16 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'CRC_16_CCITT_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of CRC_16_CCITT_module (xilinx.com:ip:blk_mem_gen:8.4) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:55:01 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'pll_ft245_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of pll_ft245_module (xilinx.com:ip:clk_wiz:5.4 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:54:31 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'altddio_out_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of altddio_out_module (xilinx.com:ip:selectio_wiz:5.1 (Rev. 9)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:54:12 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'xadc_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of xadc_module (xilinx.com:ip:xadc_wiz:3.3 (Rev. 4)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Jul  4 11:53:50 2018
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7a200tfbg484-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'pll_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of pll_module (xilinx.com:ip:clk_wiz:5.4 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:46:04 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'sub_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of sub_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:45:49 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'mult_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of mult_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:45:32 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'add_fp_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of add_fp_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:45:11 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ram_sample_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of ram_sample_module (xilinx.com:ip:blk_mem_gen:8.4) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:44:57 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ram_interim_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of ram_interim_module (xilinx.com:ip:blk_mem_gen:8.4) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:44:40 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'convert_freq_m1_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of convert_freq_m1_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:44:25 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'convert_freq_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of convert_freq_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:44:08 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'accum_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of accum_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:43:47 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'divider_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of divider_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:43:29 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'convert_half_lenght_fft_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of convert_half_lenght_fft_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:43:13 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'sqrt_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of sqrt_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:42:58 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'adder_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of adder_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:42:38 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'multiplication_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of multiplication_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:42:19 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'convert_sink_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of convert_sink_module (xilinx.com:ip:floating_point:7.1 (Rev. 5)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:42:02 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'lpm_div_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of lpm_div_module (xilinx.com:ip:div_gen:5.1 (Rev. 12)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 13:41:32 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'altddio_out_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of altddio_out_module (xilinx.com:ip:selectio_wiz:5.1 (Rev. 9)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.3.1 (win64) Build 2035080 Fri Oct 20 14:20:01 MDT 2017
+| Date         : Wed Dec  6 12:50:46 2017
+| Host         : Alex-PC running 64-bit Service Pack 1  (build 7601)
+| Command      : upgrade_ip
+| Device       : xc7k325tffg900-2
+--------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'pll_module'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of pll_module (xilinx.com:ip:clk_wiz:5.4 (Rev. 2)) to Vivado generation flows.
+
